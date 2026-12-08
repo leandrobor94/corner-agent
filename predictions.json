@@ -3647,438 +3647,6 @@
     "modelVersion": 5
   },
   {
-    "timestamp": "2026-11-08T01:35:25.266Z",
-    "match": "CD Tenerife (F) vs Alavés (F)",
-    "league": "Liga Femenina",
-    "gameId": 4751003,
-    "homeId": 26333,
-    "awayId": 68733,
-    "date": "2026-11-08",
-    "minute": 90,
-    "score": "-1--1",
-    "corners": {
-      "home": 0,
-      "away": 0,
-      "total": 0
-    },
-    "projected": {
-      "home": 0,
-      "away": 0,
-      "total": 0
-    },
-    "stats": {
-      "crosses": 0,
-      "shotsInsideBox": 0,
-      "attacks": 0,
-      "possession": {
-        "home": 50,
-        "away": 50
-      },
-      "totalShots": 0
-    },
-    "teams": {
-      "home": {
-        "corners": 0,
-        "crosses": 0,
-        "shotsInsideBox": 0,
-        "attacks": 0,
-        "totalShots": 0
-      },
-      "away": {
-        "corners": 0,
-        "crosses": 0,
-        "shotsInsideBox": 0,
-        "attacks": 0,
-        "totalShots": 0
-      }
-    },
-    "teamAlerts": [],
-    "totalAlerts": [],
-    "key": "CD Tenerife (F) vs Alavés (F)_90",
-    "correct": true,
-    "finalScore": {
-      "home": -1,
-      "away": -1
-    },
-    "finalCorners": {
-      "home": {
-        "possession": 0,
-        "totalShots": 0,
-        "shotsOnTarget": 0,
-        "corners": 0,
-        "shotsOffTarget": 0,
-        "blockedShots": 0,
-        "totalPasses": 0,
-        "fouls": 0,
-        "attacks": 0,
-        "crosses": 0,
-        "shotsInsideBox": 0,
-        "keyPasses": 0,
-        "bigChances": 0
-      },
-      "away": {
-        "possession": 0,
-        "totalShots": 0,
-        "shotsOnTarget": 0,
-        "corners": 0,
-        "shotsOffTarget": 0,
-        "blockedShots": 0,
-        "totalPasses": 0,
-        "fouls": 0,
-        "attacks": 0,
-        "crosses": 0,
-        "shotsInsideBox": 0,
-        "keyPasses": 0,
-        "bigChances": 0
-      },
-      "raw": [
-        {
-          "id": 10,
-          "name": "Posesión",
-          "competitorId": 26333,
-          "isMajor": true,
-          "value": "0",
-          "valuePercentage": 0,
-          "isPrimary": true,
-          "order": 0,
-          "isTop": true
-        },
-        {
-          "id": 3,
-          "name": "Total Remates",
-          "competitorId": 26333,
-          "categoryId": 46,
-          "categoryName": "Remates",
-          "isMajor": true,
-          "value": "0",
-          "valuePercentage": 0,
-          "categoryOrder": 1,
-          "order": 2,
-          "isTop": true
-        },
-        {
-          "id": 4,
-          "name": "Remates a Puerta",
-          "competitorId": 26333,
-          "categoryId": 46,
-          "categoryName": "Remates",
-          "isMajor": true,
-          "value": "0",
-          "valuePercentage": 0,
-          "categoryOrder": 1,
-          "order": 3,
-          "isTop": true
-        },
-        {
-          "id": 8,
-          "name": "Saques de Esquina",
-          "competitorId": 26333,
-          "value": "0",
-          "valuePercentage": 0,
-          "order": 5,
-          "isTop": true
-        },
-        {
-          "id": 9,
-          "name": "Fueras de Juego",
-          "competitorId": 26333,
-          "value": "0",
-          "valuePercentage": 0,
-          "order": 7,
-          "isTop": true
-        },
-        {
-          "id": 5,
-          "name": "Remates Fuera",
-          "competitorId": 26333,
-          "categoryId": 46,
-          "categoryName": "Remates",
-          "value": "0",
-          "valuePercentage": 0,
-          "categoryOrder": 1,
-          "order": 11
-        },
-        {
-          "id": 6,
-          "name": "Remates bloqueados",
-          "competitorId": 26333,
-          "categoryId": 46,
-          "categoryName": "Remates",
-          "value": "0",
-          "valuePercentage": 0,
-          "categoryOrder": 1,
-          "order": 12
-        },
-        {
-          "id": 25,
-          "name": "Pelotas al poste",
-          "competitorId": 26333,
-          "categoryId": 46,
-          "categoryName": "Remates",
-          "value": "0",
-          "valuePercentage": 0,
-          "categoryOrder": 1,
-          "order": 13
-        },
-        {
-          "id": 21,
-          "name": "Total de pases",
-          "competitorId": 26333,
-          "value": "0",
-          "valuePercentage": 0,
-          "order": 16
-        },
-        {
-          "id": 23,
-          "name": "Salvadas de Portero",
-          "competitorId": 26333,
-          "categoryId": 48,
-          "categoryName": "Defensivas",
-          "value": "0",
-          "valuePercentage": 0,
-          "categoryOrder": 3,
-          "order": 52
-        },
-        {
-          "id": 12,
-          "name": "Faltas",
-          "competitorId": 26333,
-          "categoryId": 50,
-          "categoryName": "Disciplinarias",
-          "value": "0",
-          "valuePercentage": 0,
-          "categoryOrder": 5,
-          "order": 91
-        },
-        {
-          "id": 10,
-          "name": "Posesión",
-          "competitorId": 68733,
-          "isMajor": true,
-          "value": "0",
-          "valuePercentage": 0,
-          "isPrimary": true,
-          "order": 0,
-          "isTop": true
-        },
-        {
-          "id": 3,
-          "name": "Total Remates",
-          "competitorId": 68733,
-          "categoryId": 46,
-          "categoryName": "Remates",
-          "isMajor": true,
-          "value": "0",
-          "valuePercentage": 0,
-          "categoryOrder": 1,
-          "order": 2,
-          "isTop": true
-        },
-        {
-          "id": 4,
-          "name": "Remates a Puerta",
-          "competitorId": 68733,
-          "categoryId": 46,
-          "categoryName": "Remates",
-          "isMajor": true,
-          "value": "0",
-          "valuePercentage": 0,
-          "categoryOrder": 1,
-          "order": 3,
-          "isTop": true
-        },
-        {
-          "id": 8,
-          "name": "Saques de Esquina",
-          "competitorId": 68733,
-          "value": "0",
-          "valuePercentage": 0,
-          "order": 5,
-          "isTop": true
-        },
-        {
-          "id": 9,
-          "name": "Fueras de Juego",
-          "competitorId": 68733,
-          "value": "0",
-          "valuePercentage": 0,
-          "order": 7,
-          "isTop": true
-        },
-        {
-          "id": 5,
-          "name": "Remates Fuera",
-          "competitorId": 68733,
-          "categoryId": 46,
-          "categoryName": "Remates",
-          "value": "0",
-          "valuePercentage": 0,
-          "categoryOrder": 1,
-          "order": 11
-        },
-        {
-          "id": 6,
-          "name": "Remates bloqueados",
-          "competitorId": 68733,
-          "categoryId": 46,
-          "categoryName": "Remates",
-          "value": "0",
-          "valuePercentage": 0,
-          "categoryOrder": 1,
-          "order": 12
-        },
-        {
-          "id": 25,
-          "name": "Pelotas al poste",
-          "competitorId": 68733,
-          "categoryId": 46,
-          "categoryName": "Remates",
-          "value": "0",
-          "valuePercentage": 0,
-          "categoryOrder": 1,
-          "order": 13
-        },
-        {
-          "id": 21,
-          "name": "Total de pases",
-          "competitorId": 68733,
-          "value": "0",
-          "valuePercentage": 0,
-          "order": 16
-        },
-        {
-          "id": 23,
-          "name": "Salvadas de Portero",
-          "competitorId": 68733,
-          "categoryId": 48,
-          "categoryName": "Defensivas",
-          "value": "0",
-          "valuePercentage": 0,
-          "categoryOrder": 3,
-          "order": 52
-        },
-        {
-          "id": 12,
-          "name": "Faltas",
-          "competitorId": 68733,
-          "categoryId": 50,
-          "categoryName": "Disciplinarias",
-          "value": "0",
-          "valuePercentage": 0,
-          "categoryOrder": 5,
-          "order": 91
-        }
-      ]
-    },
-    "_sentAlerts": [],
-    "modelVersion": 5
-  },
-  {
-    "timestamp": "2026-11-08T01:35:25.326Z",
-    "match": "Nacional Madeira vs Viseu",
-    "league": "Primeira Liga",
-    "gameId": 4757201,
-    "homeId": 894,
-    "awayId": 11163,
-    "date": "2026-11-08",
-    "minute": 90,
-    "score": "-1--1",
-    "corners": {
-      "home": 0,
-      "away": 0,
-      "total": 0
-    },
-    "projected": {
-      "home": 0,
-      "away": 0,
-      "total": 0
-    },
-    "stats": {
-      "crosses": 0,
-      "shotsInsideBox": 0,
-      "attacks": 0,
-      "possession": {
-        "home": 50,
-        "away": 50
-      },
-      "totalShots": 0
-    },
-    "teams": {
-      "home": {
-        "corners": 0,
-        "crosses": 0,
-        "shotsInsideBox": 0,
-        "attacks": 0,
-        "totalShots": 0
-      },
-      "away": {
-        "corners": 0,
-        "crosses": 0,
-        "shotsInsideBox": 0,
-        "attacks": 0,
-        "totalShots": 0
-      }
-    },
-    "teamAlerts": [],
-    "totalAlerts": [],
-    "key": "Nacional Madeira vs Viseu_90",
-    "correct": true,
-    "finalScore": {
-      "home": -1,
-      "away": -1
-    },
-    "finalCorners": {
-      "home": {
-        "possession": 50,
-        "corners": 0,
-        "attacks": 0,
-        "crosses": 0,
-        "shotsInsideBox": 0,
-        "totalShots": 0,
-        "shotsOnTarget": 0,
-        "keyPasses": 0,
-        "bigChances": 0
-      },
-      "away": {
-        "possession": 50,
-        "corners": 0,
-        "attacks": 0,
-        "crosses": 0,
-        "shotsInsideBox": 0,
-        "totalShots": 0,
-        "shotsOnTarget": 0,
-        "keyPasses": 0,
-        "bigChances": 0
-      },
-      "raw": [
-        {
-          "id": 10,
-          "name": "Posesión",
-          "competitorId": 894,
-          "isMajor": true,
-          "value": "50%",
-          "valuePercentage": 0.5,
-          "isPrimary": true,
-          "order": 0,
-          "isTop": true
-        },
-        {
-          "id": 10,
-          "name": "Posesión",
-          "competitorId": 11163,
-          "isMajor": true,
-          "value": "50%",
-          "valuePercentage": 0.5,
-          "isPrimary": true,
-          "order": 0,
-          "isTop": true
-        }
-      ]
-    },
-    "_sentAlerts": [],
-    "modelVersion": 5
-  },
-  {
     "timestamp": "2026-11-09T20:56:51.844Z",
     "match": "Viktoriya vs Ahrobiznes",
     "league": "Persha Liga",
@@ -1544655,6 +1544223,111 @@
           "value": "5",
           "valuePercentage": 0.5,
           "order": 99
+        }
+      ]
+    },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-08T08:20:48.577Z",
+    "match": "VVV-Venlo vs RKC Waalwijk",
+    "league": "Eerste",
+    "gameId": 4734163,
+    "homeId": 704,
+    "awayId": 709,
+    "date": "2026-12-08",
+    "minute": 90,
+    "score": "-1--1",
+    "corners": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+    },
+    "projected": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+    },
+    "stats": {
+      "crosses": 0,
+      "shotsInsideBox": 0,
+      "attacks": 0,
+      "possession": {
+        "home": 50,
+        "away": 50
+      },
+      "totalShots": 0
+    },
+    "teams": {
+      "home": {
+        "corners": 0,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 0,
+        "totalShots": 0
+      },
+      "away": {
+        "corners": 0,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 0,
+        "totalShots": 0
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "VVV-Venlo vs RKC Waalwijk_90",
+    "correct": true,
+    "finalScore": {
+      "home": -1,
+      "away": -1
+    },
+    "finalCorners": {
+      "home": {
+        "possession": 50,
+        "corners": 0,
+        "attacks": 0,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "away": {
+        "possession": 50,
+        "corners": 0,
+        "attacks": 0,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "raw": [
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 704,
+          "isMajor": true,
+          "value": "50%",
+          "valuePercentage": 0.5,
+          "isPrimary": true,
+          "order": 0,
+          "isTop": true
+        },
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 709,
+          "isMajor": true,
+          "value": "50%",
+          "valuePercentage": 0.5,
+          "isPrimary": true,
+          "order": 0,
+          "isTop": true
         }
       ]
     },
