@@ -945,11 +945,11 @@
     "totalShotsBox": 170
   },
   "Ekstraklasa": {
-    "matches": 305,
-    "totalCorners": 3007,
-    "totalProjected": 3060,
-    "totalCrosses": 11435,
-    "totalShotsBox": 5435
+    "matches": 306,
+    "totalCorners": 3017,
+    "totalProjected": 3070,
+    "totalCrosses": 11473,
+    "totalShotsBox": 5458
   },
   "Divisional C - Torneo Final": {
     "matches": 78,
@@ -1211,9 +1211,9 @@
     "totalShotsBox": 0
   },
   "League Two": {
-    "matches": 551,
-    "totalCorners": 5457,
-    "totalProjected": 5370,
+    "matches": 552,
+    "totalCorners": 5469,
+    "totalProjected": 5382,
     "totalCrosses": 1524,
     "totalShotsBox": 550
   },
@@ -3584,10 +3584,10 @@
     "totalShotsBox": 0
   },
   "Division 4 - Regular": {
-    "matches": 175,
-    "totalCorners": 1088,
-    "totalProjected": 1088,
-    "totalCrosses": 175,
+    "matches": 179,
+    "totalCorners": 1119,
+    "totalProjected": 1117,
+    "totalCrosses": 204,
     "totalShotsBox": 0
   },
   "Federal A - Tercera fase": {
@@ -3913,11 +3913,11 @@
     "totalShotsBox": 0
   },
   "UEFA Conference": {
-    "matches": 66,
-    "totalCorners": 641,
-    "totalProjected": 641,
-    "totalCrosses": 2258,
-    "totalShotsBox": 1193
+    "matches": 84,
+    "totalCorners": 817,
+    "totalProjected": 817,
+    "totalCrosses": 2795,
+    "totalShotsBox": 1543
   },
   "CONMEBOL Libertadores Femenina - Fase de": {
     "matches": 15,
@@ -5369,9 +5369,9 @@
     "totalShotsBox": 0
   },
   "Copa de Portugal - 5ta Ronda": {
-    "matches": 1,
-    "totalCorners": 12,
-    "totalProjected": 12,
+    "matches": 2,
+    "totalCorners": 15,
+    "totalProjected": 15,
     "totalCrosses": 0,
     "totalShotsBox": 0
   },
@@ -5388,5 +5388,40 @@
     "totalProjected": 10,
     "totalCrosses": 16,
     "totalShotsBox": 12
+  },
+  "UAE-Qatar Challenge Shield - Final": {
+    "matches": 1,
+    "totalCorners": 0,
+    "totalProjected": 0,
+    "totalCrosses": 0,
+    "totalShotsBox": 0
+  },
+  "Eliteserien -": {
+    "matches": 1,
+    "totalCorners": 11,
+    "totalProjected": 11,
+    "totalCrosses": 0,
+    "totalShotsBox": 0
+  },
+  "KNVB Cup - Segunda Ronda": {
+    "matches": 1,
+    "totalCorners": 9,
+    "totalProjected": 9,
+    "totalCrosses": 31,
+    "totalShotsBox": 22
+  },
+  "Copa del Rey - Tercera Ronda": {
+    "matches": 4,
+    "totalCorners": 56,
+    "totalProjected": 56,
+    "totalCrosses": 147,
+    "totalShotsBox": 84
+  },
+  "Copa de la liga - Cuartos de Final": {
+    "matches": 1,
+    "totalCorners": 7,
+    "totalProjected": 7,
+    "totalCrosses": 20,
+    "totalShotsBox": 21
   }
 }
