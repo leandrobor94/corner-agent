@@ -301,11 +301,11 @@
     "totalShotsBox": 0
   },
   "League One": {
-    "matches": 837,
-    "totalCorners": 8456,
-    "totalProjected": 8371,
-    "totalCrosses": 22368,
-    "totalShotsBox": 9667
+    "matches": 838,
+    "totalCorners": 8471,
+    "totalProjected": 8386,
+    "totalCrosses": 22419,
+    "totalShotsBox": 9679
   },
   "Primera división": {
     "matches": 281,
@@ -1491,11 +1491,11 @@
     "totalShotsBox": 21
   },
   "Primeira Liga": {
-    "matches": 213,
-    "totalCorners": 1811,
-    "totalProjected": 1819,
-    "totalCrosses": 7010,
-    "totalShotsBox": 3214
+    "matches": 215,
+    "totalCorners": 1837,
+    "totalProjected": 1845,
+    "totalCrosses": 7077,
+    "totalShotsBox": 3247
   },
   "CONCACAF Campeonato Sub20 -": {
     "matches": 2,
@@ -1512,9 +1512,9 @@
     "totalShotsBox": 410
   },
   "Segunda división de": {
-    "matches": 323,
-    "totalCorners": 2937,
-    "totalProjected": 2909,
+    "matches": 324,
+    "totalCorners": 2950,
+    "totalProjected": 2922,
     "totalCrosses": 1208,
     "totalShotsBox": 460
   },
@@ -1554,9 +1554,9 @@
     "totalShotsBox": 575
   },
   "7ª División": {
-    "matches": 1984,
-    "totalCorners": 6817,
-    "totalProjected": 6605,
+    "matches": 1985,
+    "totalCorners": 6833,
+    "totalProjected": 6621,
     "totalCrosses": 2591,
     "totalShotsBox": 0
   },
@@ -2198,11 +2198,11 @@
     "totalShotsBox": 60
   },
   "Primera División de": {
-    "matches": 166,
-    "totalCorners": 1565,
-    "totalProjected": 1565,
-    "totalCrosses": 6086,
-    "totalShotsBox": 2552
+    "matches": 168,
+    "totalCorners": 1582,
+    "totalProjected": 1582,
+    "totalCrosses": 6166,
+    "totalShotsBox": 2582
   },
   "NM Cupen - Primera Ronda": {
     "matches": 276,
@@ -2247,9 +2247,9 @@
     "totalShotsBox": 0
   },
   "Ligue 1": {
-    "matches": 419,
-    "totalCorners": 3574,
-    "totalProjected": 3599,
+    "matches": 420,
+    "totalCorners": 3591,
+    "totalProjected": 3616,
     "totalCrosses": 6992,
     "totalShotsBox": 3210
   },
@@ -3101,9 +3101,9 @@
     "totalShotsBox": 1643
   },
   "Copa de Turquía": {
-    "matches": 79,
-    "totalCorners": 639,
-    "totalProjected": 639,
+    "matches": 80,
+    "totalCorners": 646,
+    "totalProjected": 646,
     "totalCrosses": 0,
     "totalShotsBox": 0
   },
@@ -5514,5 +5514,26 @@
     "totalProjected": 11,
     "totalCrosses": 38,
     "totalShotsBox": 12
+  },
+  "EFL Trophy - 16avos de final": {
+    "matches": 4,
+    "totalCorners": 37,
+    "totalProjected": 37,
+    "totalCrosses": 0,
+    "totalShotsBox": 0
+  },
+  "Premier League Cup - Fase de": {
+    "matches": 2,
+    "totalCorners": 20,
+    "totalProjected": 20,
+    "totalCrosses": 0,
+    "totalShotsBox": 0
+  },
+  "Supercopa italiana - Final": {
+    "matches": 1,
+    "totalCorners": 11,
+    "totalProjected": 11,
+    "totalCrosses": 32,
+    "totalShotsBox": 23
   }
 }
