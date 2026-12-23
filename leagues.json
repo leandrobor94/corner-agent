@@ -189,9 +189,9 @@
     "totalShotsBox": 0
   },
   "Premier": {
-    "matches": 2836,
-    "totalCorners": 25876,
-    "totalProjected": 25995,
+    "matches": 2842,
+    "totalCorners": 25932,
+    "totalProjected": 26051,
     "totalCrosses": 23353,
     "totalShotsBox": 10113
   },
@@ -259,9 +259,9 @@
     "totalShotsBox": 203
   },
   "Division 1": {
-    "matches": 429,
-    "totalCorners": 3821,
-    "totalProjected": 3810,
+    "matches": 430,
+    "totalCorners": 3831,
+    "totalProjected": 3820,
     "totalCrosses": 1069,
     "totalShotsBox": 232
   },
@@ -1162,9 +1162,9 @@
     "totalShotsBox": 16
   },
   "Liga": {
-    "matches": 388,
-    "totalCorners": 3906,
-    "totalProjected": 3905,
+    "matches": 389,
+    "totalCorners": 3911,
+    "totalProjected": 3910,
     "totalCrosses": 7268,
     "totalShotsBox": 3803
   },
@@ -1260,9 +1260,9 @@
     "totalShotsBox": 0
   },
   "First": {
-    "matches": 423,
-    "totalCorners": 3612,
-    "totalProjected": 3629,
+    "matches": 426,
+    "totalCorners": 3636,
+    "totalProjected": 3653,
     "totalCrosses": 642,
     "totalShotsBox": 222
   },
@@ -1827,11 +1827,11 @@
     "totalShotsBox": 129
   },
   "UAE Pro": {
-    "matches": 186,
-    "totalCorners": 1625,
-    "totalProjected": 1649,
-    "totalCrosses": 5573,
-    "totalShotsBox": 2824
+    "matches": 189,
+    "totalCorners": 1650,
+    "totalProjected": 1674,
+    "totalCrosses": 5672,
+    "totalShotsBox": 2873
   },
   "Superliga de Kosovo - Regular": {
     "matches": 169,
@@ -1841,7 +1841,7 @@
     "totalShotsBox": 36
   },
   "Persian Gulf Pro": {
-    "matches": 294,
+    "matches": 297,
     "totalCorners": 0,
     "totalProjected": 2,
     "totalCrosses": 0,
@@ -2177,9 +2177,9 @@
     "totalShotsBox": 901
   },
   "Liga Super - Regular": {
-    "matches": 89,
-    "totalCorners": 810,
-    "totalProjected": 815,
+    "matches": 91,
+    "totalCorners": 827,
+    "totalProjected": 832,
     "totalCrosses": 125,
     "totalShotsBox": 34
   },
@@ -2198,11 +2198,11 @@
     "totalShotsBox": 60
   },
   "Primera División de": {
-    "matches": 168,
-    "totalCorners": 1582,
-    "totalProjected": 1582,
-    "totalCrosses": 6166,
-    "totalShotsBox": 2582
+    "matches": 169,
+    "totalCorners": 1588,
+    "totalProjected": 1588,
+    "totalCrosses": 6195,
+    "totalShotsBox": 2598
   },
   "NM Cupen - Primera Ronda": {
     "matches": 276,
@@ -2254,9 +2254,9 @@
     "totalShotsBox": 3210
   },
   "Abissnet": {
-    "matches": 127,
-    "totalCorners": 1028,
-    "totalProjected": 1025,
+    "matches": 129,
+    "totalCorners": 1055,
+    "totalProjected": 1052,
     "totalCrosses": 167,
     "totalShotsBox": 30
   },
@@ -2513,9 +2513,9 @@
     "totalShotsBox": 11
   },
   "Premier League - Regular": {
-    "matches": 168,
-    "totalCorners": 1436,
-    "totalProjected": 1434,
+    "matches": 171,
+    "totalCorners": 1465,
+    "totalProjected": 1463,
     "totalCrosses": 84,
     "totalShotsBox": 16
   },
@@ -2730,9 +2730,9 @@
     "totalShotsBox": 0
   },
   "Pro": {
-    "matches": 59,
-    "totalCorners": 505,
-    "totalProjected": 505,
+    "matches": 60,
+    "totalCorners": 509,
+    "totalProjected": 509,
     "totalCrosses": 0,
     "totalShotsBox": 0
   },
@@ -2828,9 +2828,9 @@
     "totalShotsBox": 32
   },
   "Kategoria e Parë": {
-    "matches": 101,
-    "totalCorners": 843,
-    "totalProjected": 848,
+    "matches": 102,
+    "totalCorners": 848,
+    "totalProjected": 853,
     "totalCrosses": 232,
     "totalShotsBox": 28
   },
@@ -3101,9 +3101,9 @@
     "totalShotsBox": 1643
   },
   "Copa de Turquía": {
-    "matches": 80,
-    "totalCorners": 646,
-    "totalProjected": 646,
+    "matches": 84,
+    "totalCorners": 674,
+    "totalProjected": 674,
     "totalCrosses": 0,
     "totalShotsBox": 0
   },
@@ -3213,7 +3213,7 @@
     "totalShotsBox": 391
   },
   "Azadegan": {
-    "matches": 85,
+    "matches": 90,
     "totalCorners": 0,
     "totalProjected": 0,
     "totalCrosses": 0,
@@ -3801,9 +3801,9 @@
     "totalShotsBox": 0
   },
   "Liga Unitel": {
-    "matches": 41,
-    "totalCorners": 191,
-    "totalProjected": 192,
+    "matches": 42,
+    "totalCorners": 204,
+    "totalProjected": 205,
     "totalCrosses": 0,
     "totalShotsBox": 0
   },
@@ -5535,5 +5535,19 @@
     "totalProjected": 11,
     "totalCrosses": 32,
     "totalShotsBox": 23
+  },
+  "Emperors Cup - Cuartos de Final": {
+    "matches": 4,
+    "totalCorners": 41,
+    "totalProjected": 41,
+    "totalCrosses": 0,
+    "totalShotsBox": 0
+  },
+  "Copa griega - Octavos de final": {
+    "matches": 2,
+    "totalCorners": 11,
+    "totalProjected": 11,
+    "totalCrosses": 0,
+    "totalShotsBox": 0
   }
 }
