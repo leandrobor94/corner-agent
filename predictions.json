@@ -862575,92 +862575,6 @@
     "modelVersion": 5
   },
   {
-    "timestamp": "2026-12-17T22:36:21.817Z",
-    "match": "Club Xelaju vs CSD Municipal",
-    "league": "Liga Nacional - Final",
-    "gameId": 4921832,
-    "homeId": 9015,
-    "awayId": 9020,
-    "date": "2026-12-17",
-    "minute": 70,
-    "score": "1-1",
-    "corners": {
-      "home": 4,
-      "away": 7,
-      "total": 11
-    },
-    "projected": {
-      "home": 7,
-      "away": 11,
-      "total": 14
-    },
-    "stats": {
-      "crosses": 34,
-      "shotsInsideBox": 2,
-      "shotsOnTarget": 2,
-      "keyPasses": 0,
-      "bigChances": 0,
-      "attacks": 136,
-      "possession": {
-        "home": 60,
-        "away": 40
-      },
-      "totalShots": 4
-    },
-    "teams": {
-      "home": {
-        "corners": 4,
-        "crosses": 19,
-        "shotsInsideBox": 1,
-        "shotsOnTarget": 1,
-        "keyPasses": 0,
-        "bigChances": 0,
-        "attacks": 77,
-        "totalShots": 2
-      },
-      "away": {
-        "corners": 7,
-        "crosses": 15,
-        "shotsInsideBox": 1,
-        "shotsOnTarget": 1,
-        "keyPasses": 0,
-        "bigChances": 0,
-        "attacks": 59,
-        "totalShots": 2
-      }
-    },
-    "teamAlerts": [
-      {
-        "team": "Club Xelaju",
-        "line": 4.5,
-        "prob": 77,
-        "current": 4,
-        "projected": 7,
-        "side": "home",
-        "reasoning": "Club Xelaju 19 centros, 1 tiros área, 60% posesión | empate, busca el gol"
-      },
-      {
-        "team": "CSD Municipal",
-        "line": 7.5,
-        "prob": 80,
-        "current": 7,
-        "projected": 11,
-        "side": "away",
-        "reasoning": "CSD Municipal 15 centros, 1 tiros área, 40% posesión | empate, busca el gol"
-      }
-    ],
-    "totalAlerts": [],
-    "key": "Club Xelaju vs CSD Municipal_70",
-    "correct": null,
-    "finalScore": null,
-    "finalCorners": null,
-    "_sentAlerts": [
-      "CSD Municipal_O7.5",
-      "Club Xelaju_O4.5"
-    ],
-    "modelVersion": 5
-  },
-  {
     "timestamp": "2026-12-17T22:36:22.765Z",
     "match": "Al Shamal vs Shabab Al Ahly",
     "league": "UAE-Qatar Challenge Shield - Final",
@@ -1067587,6 +1067501,70 @@
         }
       ]
     },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-25T08:24:33.220Z",
+    "match": "Tai Po FC vs Eastern SC",
+    "league": "HK Senior",
+    "gameId": 4884414,
+    "homeId": 16976,
+    "awayId": 16958,
+    "date": "2026-12-25",
+    "minute": 70,
+    "score": "0-1",
+    "corners": {
+      "home": 2,
+      "away": 6,
+      "total": 8
+    },
+    "projected": {
+      "home": 3,
+      "away": 7,
+      "total": 10
+    },
+    "stats": {
+      "crosses": 26,
+      "shotsInsideBox": 4,
+      "shotsOnTarget": 6,
+      "keyPasses": 0,
+      "bigChances": 0,
+      "attacks": 100,
+      "possession": {
+        "home": 50,
+        "away": 50
+      },
+      "totalShots": 6
+    },
+    "teams": {
+      "home": {
+        "corners": 2,
+        "crosses": 15,
+        "shotsInsideBox": 3,
+        "shotsOnTarget": 5,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 58,
+        "totalShots": 5
+      },
+      "away": {
+        "corners": 6,
+        "crosses": 11,
+        "shotsInsideBox": 1,
+        "shotsOnTarget": 1,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 42,
+        "totalShots": 1
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Tai Po FC vs Eastern SC_70",
+    "correct": null,
+    "finalScore": null,
+    "finalCorners": null,
     "_sentAlerts": [],
     "modelVersion": 5
   }
