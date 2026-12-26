@@ -851481,174 +851481,6 @@
     "modelVersion": 5
   },
   {
-    "timestamp": "2026-12-19T07:07:12.111Z",
-    "match": "V-Varen Nagasaki vs Urawa Red Diamonds",
-    "league": "J",
-    "gameId": 4739514,
-    "homeId": 10304,
-    "awayId": 2141,
-    "date": "2026-12-19",
-    "minute": 77,
-    "score": "1-1",
-    "corners": {
-      "home": 7,
-      "away": 2,
-      "total": 9
-    },
-    "projected": {
-      "home": 11,
-      "away": 4,
-      "total": 13
-    },
-    "stats": {
-      "crosses": 37,
-      "shotsInsideBox": 19,
-      "shotsOnTarget": 12,
-      "keyPasses": 30,
-      "bigChances": 4,
-      "attacks": 154,
-      "possession": {
-        "home": 48,
-        "away": 52
-      },
-      "totalShots": 34
-    },
-    "teams": {
-      "home": {
-        "corners": 7,
-        "crosses": 25,
-        "shotsInsideBox": 11,
-        "shotsOnTarget": 10,
-        "keyPasses": 19,
-        "bigChances": 2,
-        "attacks": 87,
-        "totalShots": 19
-      },
-      "away": {
-        "corners": 2,
-        "crosses": 12,
-        "shotsInsideBox": 8,
-        "shotsOnTarget": 2,
-        "keyPasses": 11,
-        "bigChances": 2,
-        "attacks": 67,
-        "totalShots": 15
-      }
-    },
-    "teamAlerts": [
-      {
-        "team": "V-Varen Nagasaki",
-        "line": 7.5,
-        "prob": 80,
-        "current": 7,
-        "projected": 11,
-        "side": "home",
-        "reasoning": "V-Varen Nagasaki 25 centros, 11 tiros área, 48% posesión | empate, busca el gol"
-      }
-    ],
-    "totalAlerts": [
-      {
-        "line": 10.5,
-        "prob": 70,
-        "current": 9,
-        "projected": 13
-      }
-    ],
-    "key": "V-Varen Nagasaki vs Urawa Red Diamonds_77",
-    "correct": null,
-    "finalScore": null,
-    "finalCorners": null,
-    "_sentAlerts": [
-      "V-Varen Nagasaki_O7.5",
-      "Total_O10.5"
-    ],
-    "modelVersion": 5
-  },
-  {
-    "timestamp": "2026-12-19T07:07:12.127Z",
-    "match": "Fukuoka vs Shimizu S-Pulse",
-    "league": "J",
-    "gameId": 4739515,
-    "homeId": 2168,
-    "awayId": 2156,
-    "date": "2026-12-19",
-    "minute": 78,
-    "score": "1-1",
-    "corners": {
-      "home": 7,
-      "away": 3,
-      "total": 10
-    },
-    "projected": {
-      "home": 11,
-      "away": 5,
-      "total": 14
-    },
-    "stats": {
-      "crosses": 27,
-      "shotsInsideBox": 13,
-      "shotsOnTarget": 4,
-      "keyPasses": 14,
-      "bigChances": 3,
-      "attacks": 137,
-      "possession": {
-        "home": 41,
-        "away": 59
-      },
-      "totalShots": 23
-    },
-    "teams": {
-      "home": {
-        "corners": 7,
-        "crosses": 12,
-        "shotsInsideBox": 6,
-        "shotsOnTarget": 1,
-        "keyPasses": 5,
-        "bigChances": 1,
-        "attacks": 65,
-        "totalShots": 13
-      },
-      "away": {
-        "corners": 3,
-        "crosses": 15,
-        "shotsInsideBox": 7,
-        "shotsOnTarget": 3,
-        "keyPasses": 9,
-        "bigChances": 2,
-        "attacks": 72,
-        "totalShots": 10
-      }
-    },
-    "teamAlerts": [
-      {
-        "team": "Fukuoka",
-        "line": 7.5,
-        "prob": 80,
-        "current": 7,
-        "projected": 11,
-        "side": "home",
-        "reasoning": "Fukuoka 12 centros, 6 tiros área, 41% posesión | empate, busca el gol"
-      }
-    ],
-    "totalAlerts": [
-      {
-        "line": 10.5,
-        "prob": 77,
-        "current": 10,
-        "projected": 14
-      }
-    ],
-    "key": "Fukuoka vs Shimizu S-Pulse_78",
-    "correct": null,
-    "finalScore": null,
-    "finalCorners": null,
-    "_sentAlerts": [
-      "Fukuoka_O7.5",
-      "Total_O10.5"
-    ],
-    "modelVersion": 5
-  },
-  {
     "timestamp": "2026-12-19T07:07:12.174Z",
     "match": "Nagoya Grampus vs Hiroshima Sanfrecce",
     "league": "J",
@@ -1039558,6 +1039390,6973 @@
           "categoryOrder": 5,
           "order": 92,
           "markedTeam": 2
+        }
+      ]
+    },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:04.840Z",
+    "match": "Ho Chi Minh City vs Truong Tuoi Dong Nai",
+    "league": "V- League 1",
+    "gameId": 4826861,
+    "homeId": 19118,
+    "awayId": 24499,
+    "date": "2026-12-26",
+    "minute": 77,
+    "score": "0-2",
+    "corners": {
+      "home": 8,
+      "away": 1,
+      "total": 9
+    },
+    "projected": {
+      "home": 12,
+      "away": 1,
+      "total": 12
+    },
+    "stats": {
+      "crosses": 54,
+      "shotsInsideBox": 17,
+      "shotsOnTarget": 11,
+      "keyPasses": 0,
+      "bigChances": 0,
+      "attacks": 215,
+      "possession": {
+        "home": 68,
+        "away": 32
+      },
+      "totalShots": 27
+    },
+    "teams": {
+      "home": {
+        "corners": 8,
+        "crosses": 36,
+        "shotsInsideBox": 10,
+        "shotsOnTarget": 5,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 144,
+        "totalShots": 16
+      },
+      "away": {
+        "corners": 1,
+        "crosses": 18,
+        "shotsInsideBox": 7,
+        "shotsOnTarget": 6,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 71,
+        "totalShots": 11
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Ho Chi Minh City vs Truong Tuoi Dong Nai_77",
+    "correct": null,
+    "finalScore": null,
+    "finalCorners": null,
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:04.842Z",
+    "match": "Lee Man FC vs Kowloon City",
+    "league": "HK Senior",
+    "gameId": 4885034,
+    "homeId": 49615,
+    "awayId": 27356,
+    "date": "2026-12-26",
+    "minute": 90,
+    "score": "0-1",
+    "corners": {
+      "home": 6,
+      "away": 0,
+      "total": 6
+    },
+    "projected": {
+      "home": 6,
+      "away": 0,
+      "total": 6
+    },
+    "stats": {
+      "crosses": 0,
+      "shotsInsideBox": 0,
+      "attacks": 149,
+      "possession": {
+        "home": 61,
+        "away": 39
+      },
+      "totalShots": 2
+    },
+    "teams": {
+      "home": {
+        "corners": 6,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 83,
+        "totalShots": 1
+      },
+      "away": {
+        "corners": 0,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 66,
+        "totalShots": 1
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Lee Man FC vs Kowloon City_90",
+    "correct": true,
+    "finalScore": {
+      "home": 0,
+      "away": 1
+    },
+    "finalCorners": {
+      "home": {
+        "possession": 61,
+        "totalShots": 1,
+        "shotsOnTarget": 1,
+        "corners": 6,
+        "redCards": 0,
+        "attacks": 83,
+        "shotsOffTarget": 0,
+        "blockedShots": 0,
+        "freeKicks": 14,
+        "throwIns": 14,
+        "yellowCards": 4,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "away": {
+        "possession": 39,
+        "totalShots": 1,
+        "shotsOnTarget": 1,
+        "corners": 0,
+        "redCards": 0,
+        "attacks": 66,
+        "shotsOffTarget": 0,
+        "blockedShots": 0,
+        "freeKicks": 10,
+        "throwIns": 13,
+        "yellowCards": 3,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "raw": [
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 49615,
+          "isMajor": true,
+          "value": "61%",
+          "valuePercentage": 0.61,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Remates",
+          "competitorId": 49615,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "1",
+          "valuePercentage": 0.5,
+          "categoryOrder": 1,
+          "order": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Remates a Puerta",
+          "competitorId": 49615,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "1",
+          "valuePercentage": 0.5,
+          "categoryOrder": 1,
+          "order": 3,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 49615,
+          "value": "6",
+          "valuePercentage": 1,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 49615,
+          "value": "2",
+          "valuePercentage": 0.5,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 49615,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 49615,
+          "value": "83",
+          "valuePercentage": 0.56,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Remates Fuera",
+          "competitorId": 49615,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 1,
+          "order": 11
+        },
+        {
+          "id": 6,
+          "name": "Remates bloqueados",
+          "competitorId": 49615,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 1,
+          "order": 12
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 49615,
+          "value": "14",
+          "valuePercentage": 0.58,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 49615,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "14",
+          "valuePercentage": 0.52,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 1
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 49615,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "4",
+          "valuePercentage": 0.67,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 49615,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "4",
+          "valuePercentage": 0.57,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 2
+        },
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 27356,
+          "isMajor": true,
+          "value": "39%",
+          "valuePercentage": 0.39,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Remates",
+          "competitorId": 27356,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "1",
+          "valuePercentage": 0.5,
+          "categoryOrder": 1,
+          "order": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Remates a Puerta",
+          "competitorId": 27356,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "1",
+          "valuePercentage": 0.5,
+          "categoryOrder": 1,
+          "order": 3,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 27356,
+          "value": "0",
+          "valuePercentage": 0,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 27356,
+          "value": "2",
+          "valuePercentage": 0.5,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 27356,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 27356,
+          "value": "66",
+          "valuePercentage": 0.44,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Remates Fuera",
+          "competitorId": 27356,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 1,
+          "order": 11
+        },
+        {
+          "id": 6,
+          "name": "Remates bloqueados",
+          "competitorId": 27356,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 1,
+          "order": 12
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 27356,
+          "value": "10",
+          "valuePercentage": 0.42,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 27356,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "13",
+          "valuePercentage": 0.48,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 1
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 27356,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "2",
+          "valuePercentage": 0.33,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 27356,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "3",
+          "valuePercentage": 0.43,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 2
+        }
+      ]
+    },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:04.926Z",
+    "match": "Bali United FC vs Persebaya Surabaya",
+    "league": "Liga",
+    "gameId": 4808648,
+    "homeId": 24001,
+    "awayId": 10397,
+    "date": "2026-12-26",
+    "minute": 90,
+    "score": "4-0",
+    "corners": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+    },
+    "projected": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+    },
+    "stats": {
+      "crosses": 0,
+      "shotsInsideBox": 0,
+      "attacks": 168,
+      "possession": {
+        "home": 62,
+        "away": 38
+      },
+      "totalShots": 29
+    },
+    "teams": {
+      "home": {
+        "corners": 4,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 98,
+        "totalShots": 21
+      },
+      "away": {
+        "corners": 6,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 70,
+        "totalShots": 8
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Bali United FC vs Persebaya Surabaya_90",
+    "correct": true,
+    "finalScore": {
+      "home": 4,
+      "away": 0
+    },
+    "finalCorners": {
+      "home": {
+        "possession": 62,
+        "totalShots": 21,
+        "shotsOnTarget": 10,
+        "corners": 4,
+        "redCards": 0,
+        "attacks": 98,
+        "shotsOffTarget": 11,
+        "freeKicks": 9,
+        "throwIns": 3,
+        "yellowCards": 2,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "away": {
+        "possession": 38,
+        "totalShots": 8,
+        "shotsOnTarget": 4,
+        "corners": 6,
+        "redCards": 2,
+        "attacks": 70,
+        "shotsOffTarget": 4,
+        "freeKicks": 10,
+        "throwIns": 8,
+        "yellowCards": 0,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "raw": [
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 24001,
+          "isMajor": true,
+          "value": "62%",
+          "valuePercentage": 0.62,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Remates",
+          "competitorId": 24001,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "21",
+          "valuePercentage": 0.72,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Remates a Puerta",
+          "competitorId": 24001,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "10",
+          "valuePercentage": 0.71,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 24001,
+          "value": "4",
+          "valuePercentage": 0.4,
+          "order": 5,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 24001,
+          "value": "1",
+          "valuePercentage": 0.5,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 24001,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 24001,
+          "value": "98",
+          "valuePercentage": 0.58,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Remates Fuera",
+          "competitorId": 24001,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "11",
+          "valuePercentage": 0.73,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 1
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 24001,
+          "value": "9",
+          "valuePercentage": 0.47,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 24001,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "3",
+          "valuePercentage": 0.27,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 24001,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "3",
+          "valuePercentage": 0.19,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 2
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 24001,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "2",
+          "valuePercentage": 1,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 2
+        },
+        {
+          "id": 29,
+          "name": "Sustituciones",
+          "competitorId": 24001,
+          "value": "5",
+          "valuePercentage": 0.5,
+          "order": 99
+        },
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 10397,
+          "isMajor": true,
+          "value": "38%",
+          "valuePercentage": 0.38,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Remates",
+          "competitorId": 10397,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "8",
+          "valuePercentage": 0.28,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Remates a Puerta",
+          "competitorId": 10397,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "4",
+          "valuePercentage": 0.29,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 10397,
+          "value": "6",
+          "valuePercentage": 0.6,
+          "order": 5,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 10397,
+          "value": "1",
+          "valuePercentage": 0.5,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 10397,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "2",
+          "valuePercentage": 1,
+          "categoryOrder": 5,
+          "order": 9,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 10397,
+          "value": "70",
+          "valuePercentage": 0.42,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Remates Fuera",
+          "competitorId": 10397,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "4",
+          "valuePercentage": 0.27,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 1
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 10397,
+          "value": "10",
+          "valuePercentage": 0.53,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 10397,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "8",
+          "valuePercentage": 0.73,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 10397,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "13",
+          "valuePercentage": 0.81,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 2
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 10397,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 2
+        },
+        {
+          "id": 29,
+          "name": "Sustituciones",
+          "competitorId": 10397,
+          "value": "5",
+          "valuePercentage": 0.5,
+          "order": 99
+        }
+      ]
+    },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:04.935Z",
+    "match": "Brujas vs Charleroi",
+    "league": "Jupiler Pro",
+    "gameId": 4740653,
+    "homeId": 1169,
+    "awayId": 1178,
+    "date": "2026-12-26",
+    "minute": 62,
+    "score": "2-0",
+    "corners": {
+      "home": 4,
+      "away": 0,
+      "total": 4
+    },
+    "projected": {
+      "home": 6,
+      "away": 0,
+      "total": 6
+    },
+    "stats": {
+      "crosses": 23,
+      "shotsInsideBox": 15,
+      "shotsOnTarget": 7,
+      "keyPasses": 19,
+      "bigChances": 3,
+      "attacks": 112,
+      "possession": {
+        "home": 56,
+        "away": 44
+      },
+      "totalShots": 23
+    },
+    "teams": {
+      "home": {
+        "corners": 4,
+        "crosses": 13,
+        "shotsInsideBox": 6,
+        "shotsOnTarget": 4,
+        "keyPasses": 8,
+        "bigChances": 3,
+        "attacks": 60,
+        "totalShots": 9
+      },
+      "away": {
+        "corners": 0,
+        "crosses": 10,
+        "shotsInsideBox": 9,
+        "shotsOnTarget": 3,
+        "keyPasses": 11,
+        "bigChances": 0,
+        "attacks": 52,
+        "totalShots": 14
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Brujas vs Charleroi_62",
+    "correct": null,
+    "finalScore": null,
+    "finalCorners": null,
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.010Z",
+    "match": "Java United vs Dewa United",
+    "league": "Liga",
+    "gameId": 4808649,
+    "homeId": 82090,
+    "awayId": 70869,
+    "date": "2026-12-26",
+    "minute": 90,
+    "score": "0-5",
+    "corners": {
+      "home": 6,
+      "away": 7,
+      "total": 13
+    },
+    "projected": {
+      "home": 6,
+      "away": 7,
+      "total": 13
+    },
+    "stats": {
+      "crosses": 0,
+      "shotsInsideBox": 0,
+      "attacks": 206,
+      "possession": {
+        "home": 38,
+        "away": 62
+      },
+      "totalShots": 24
+    },
+    "teams": {
+      "home": {
+        "corners": 6,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 83,
+        "totalShots": 3
+      },
+      "away": {
+        "corners": 7,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 123,
+        "totalShots": 21
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Java United vs Dewa United_90",
+    "correct": true,
+    "finalScore": {
+      "home": 0,
+      "away": 5
+    },
+    "finalCorners": {
+      "home": {
+        "possession": 38,
+        "totalShots": 3,
+        "shotsOnTarget": 2,
+        "corners": 6,
+        "redCards": 0,
+        "attacks": 83,
+        "shotsOffTarget": 1,
+        "freeKicks": 10,
+        "throwIns": 13,
+        "yellowCards": 1,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "away": {
+        "possession": 62,
+        "totalShots": 21,
+        "shotsOnTarget": 7,
+        "corners": 7,
+        "redCards": 0,
+        "attacks": 123,
+        "shotsOffTarget": 14,
+        "freeKicks": 10,
+        "throwIns": 16,
+        "yellowCards": 1,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "raw": [
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 82090,
+          "isMajor": true,
+          "value": "38%",
+          "valuePercentage": 0.38,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Remates",
+          "competitorId": 82090,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "3",
+          "valuePercentage": 0.12,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Remates a Puerta",
+          "competitorId": 82090,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "2",
+          "valuePercentage": 0.22,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 82090,
+          "value": "6",
+          "valuePercentage": 0.46,
+          "order": 5,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 82090,
+          "value": "2",
+          "valuePercentage": 1,
+          "order": 7,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 82090,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 82090,
+          "value": "83",
+          "valuePercentage": 0.4,
+          "order": 10,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Remates Fuera",
+          "competitorId": 82090,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "1",
+          "valuePercentage": 0.07,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 2
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 82090,
+          "value": "10",
+          "valuePercentage": 0.5,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 82090,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "13",
+          "valuePercentage": 0.45,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 82090,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "15",
+          "valuePercentage": 0.88,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 82090,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "1",
+          "valuePercentage": 0.5,
+          "categoryOrder": 5,
+          "order": 92
+        },
+        {
+          "id": 29,
+          "name": "Sustituciones",
+          "competitorId": 82090,
+          "value": "5",
+          "valuePercentage": 0.5,
+          "order": 99
+        },
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 70869,
+          "isMajor": true,
+          "value": "62%",
+          "valuePercentage": 0.62,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Remates",
+          "competitorId": 70869,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "21",
+          "valuePercentage": 0.88,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Remates a Puerta",
+          "competitorId": 70869,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "7",
+          "valuePercentage": 0.78,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 70869,
+          "value": "7",
+          "valuePercentage": 0.54,
+          "order": 5,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 70869,
+          "value": "0",
+          "valuePercentage": 0,
+          "order": 7,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 70869,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 70869,
+          "value": "123",
+          "valuePercentage": 0.6,
+          "order": 10,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Remates Fuera",
+          "competitorId": 70869,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "14",
+          "valuePercentage": 0.93,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 2
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 70869,
+          "value": "10",
+          "valuePercentage": 0.5,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 70869,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "16",
+          "valuePercentage": 0.55,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 70869,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "2",
+          "valuePercentage": 0.12,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 70869,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "1",
+          "valuePercentage": 0.5,
+          "categoryOrder": 5,
+          "order": 92
+        },
+        {
+          "id": 29,
+          "name": "Sustituciones",
+          "competitorId": 70869,
+          "value": "5",
+          "valuePercentage": 0.5,
+          "order": 99
+        }
+      ]
+    },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.019Z",
+    "match": "Aston Villa vs Leeds United",
+    "league": "Premier",
+    "gameId": 4741941,
+    "homeId": 109,
+    "awayId": 36,
+    "date": "2026-12-26",
+    "minute": 63,
+    "score": "2-0",
+    "corners": {
+      "home": 3,
+      "away": 3,
+      "total": 6
+    },
+    "projected": {
+      "home": 4,
+      "away": 5,
+      "total": 9
+    },
+    "stats": {
+      "crosses": 20,
+      "shotsInsideBox": 7,
+      "shotsOnTarget": 4,
+      "keyPasses": 12,
+      "bigChances": 1,
+      "attacks": 119,
+      "possession": {
+        "home": 62,
+        "away": 38
+      },
+      "totalShots": 14
+    },
+    "teams": {
+      "home": {
+        "corners": 3,
+        "crosses": 10,
+        "shotsInsideBox": 5,
+        "shotsOnTarget": 2,
+        "keyPasses": 9,
+        "bigChances": 1,
+        "attacks": 78,
+        "totalShots": 10
+      },
+      "away": {
+        "corners": 3,
+        "crosses": 10,
+        "shotsInsideBox": 2,
+        "shotsOnTarget": 2,
+        "keyPasses": 3,
+        "bigChances": 0,
+        "attacks": 41,
+        "totalShots": 4
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Aston Villa vs Leeds United_63",
+    "correct": null,
+    "finalScore": null,
+    "finalCorners": null,
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.097Z",
+    "match": "Fakirapool Young Men vs Brothers U.",
+    "league": "Premier",
+    "gameId": 4856666,
+    "homeId": 54568,
+    "awayId": 49386,
+    "date": "2026-12-26",
+    "minute": 90,
+    "score": "2-0",
+    "corners": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+    },
+    "projected": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+    },
+    "stats": {
+      "crosses": 0,
+      "shotsInsideBox": 0,
+      "attacks": 0,
+      "possession": {
+        "home": 50,
+        "away": 50
+      },
+      "totalShots": 0
+    },
+    "teams": {
+      "home": {
+        "corners": 0,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 0,
+        "totalShots": 0
+      },
+      "away": {
+        "corners": 0,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 0,
+        "totalShots": 0
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Fakirapool Young Men vs Brothers U._90",
+    "correct": true,
+    "finalScore": {
+      "home": 2,
+      "away": 0
+    },
+    "finalCorners": {
+      "home": {
+        "possession": 50,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "corners": 0,
+        "redCards": 0,
+        "shotsOffTarget": 0,
+        "yellowCards": 1,
+        "attacks": 0,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "away": {
+        "possession": 50,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "corners": 0,
+        "redCards": 0,
+        "shotsOffTarget": 0,
+        "yellowCards": 0,
+        "attacks": 0,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "raw": [
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 54568,
+          "isMajor": true,
+          "value": "50%",
+          "valuePercentage": 0.5,
+          "isPrimary": true,
+          "order": 0,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Remates",
+          "competitorId": 54568,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 1,
+          "order": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Remates a Puerta",
+          "competitorId": 54568,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 1,
+          "order": 3,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 54568,
+          "value": "0",
+          "valuePercentage": 0,
+          "order": 5,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 54568,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Remates Fuera",
+          "competitorId": 54568,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 1,
+          "order": 11
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 54568,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "1",
+          "valuePercentage": 1,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 2
+        },
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 49386,
+          "isMajor": true,
+          "value": "50%",
+          "valuePercentage": 0.5,
+          "isPrimary": true,
+          "order": 0,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Remates",
+          "competitorId": 49386,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 1,
+          "order": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Remates a Puerta",
+          "competitorId": 49386,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 1,
+          "order": 3,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 49386,
+          "value": "0",
+          "valuePercentage": 0,
+          "order": 5,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 49386,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Remates Fuera",
+          "competitorId": 49386,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 1,
+          "order": 11
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 49386,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 2
+        }
+      ]
+    },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.108Z",
+    "match": "Sheffield Utd vs Middlesbrough",
+    "league": "Championship",
+    "gameId": 4745948,
+    "homeId": 20,
+    "awayId": 115,
+    "date": "2026-12-26",
+    "minute": 64,
+    "score": "1-0",
+    "corners": {
+      "home": 3,
+      "away": 1,
+      "total": 4
+    },
+    "projected": {
+      "home": 5,
+      "away": 2,
+      "total": 7
+    },
+    "stats": {
+      "crosses": 20,
+      "shotsInsideBox": 10,
+      "shotsOnTarget": 2,
+      "keyPasses": 8,
+      "bigChances": 2,
+      "attacks": 0,
+      "possession": {
+        "home": 31,
+        "away": 69
+      },
+      "totalShots": 13
+    },
+    "teams": {
+      "home": {
+        "corners": 3,
+        "crosses": 8,
+        "shotsInsideBox": 5,
+        "shotsOnTarget": 2,
+        "keyPasses": 6,
+        "bigChances": 2,
+        "attacks": 0,
+        "totalShots": 6
+      },
+      "away": {
+        "corners": 1,
+        "crosses": 12,
+        "shotsInsideBox": 5,
+        "shotsOnTarget": 0,
+        "keyPasses": 2,
+        "bigChances": 0,
+        "attacks": 0,
+        "totalShots": 7
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Sheffield Utd vs Middlesbrough_64",
+    "correct": null,
+    "finalScore": null,
+    "finalCorners": null,
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.181Z",
+    "match": "Rahmatgonj Mfs vs Fortis",
+    "league": "Premier",
+    "gameId": 4856667,
+    "homeId": 49387,
+    "awayId": 73180,
+    "date": "2026-12-26",
+    "minute": 90,
+    "score": "0-0",
+    "corners": {
+      "home": 3,
+      "away": 3,
+      "total": 6
+    },
+    "projected": {
+      "home": 3,
+      "away": 3,
+      "total": 6
+    },
+    "stats": {
+      "crosses": 0,
+      "shotsInsideBox": 0,
+      "attacks": 140,
+      "possession": {
+        "home": 52,
+        "away": 48
+      },
+      "totalShots": 7
+    },
+    "teams": {
+      "home": {
+        "corners": 3,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 66,
+        "totalShots": 3
+      },
+      "away": {
+        "corners": 3,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 74,
+        "totalShots": 4
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Rahmatgonj Mfs vs Fortis_90",
+    "correct": true,
+    "finalScore": {
+      "home": 0,
+      "away": 0
+    },
+    "finalCorners": {
+      "home": {
+        "possession": 52,
+        "totalShots": 3,
+        "shotsOnTarget": 0,
+        "corners": 3,
+        "redCards": 0,
+        "attacks": 66,
+        "shotsOffTarget": 3,
+        "freeKicks": 12,
+        "throwIns": 14,
+        "yellowCards": 3,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "away": {
+        "possession": 48,
+        "totalShots": 4,
+        "shotsOnTarget": 2,
+        "corners": 3,
+        "redCards": 1,
+        "attacks": 74,
+        "shotsOffTarget": 2,
+        "freeKicks": 20,
+        "throwIns": 22,
+        "yellowCards": 3,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "raw": [
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 49387,
+          "isMajor": true,
+          "value": "52%",
+          "valuePercentage": 0.52,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Remates",
+          "competitorId": 49387,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "3",
+          "valuePercentage": 0.43,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Remates a Puerta",
+          "competitorId": 49387,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 49387,
+          "value": "3",
+          "valuePercentage": 0.5,
+          "order": 5,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 49387,
+          "value": "0",
+          "valuePercentage": 0,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 49387,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 49387,
+          "value": "66",
+          "valuePercentage": 0.47,
+          "order": 10,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Remates Fuera",
+          "competitorId": 49387,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "3",
+          "valuePercentage": 0.6,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 1
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 49387,
+          "value": "12",
+          "valuePercentage": 0.38,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 49387,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "14",
+          "valuePercentage": 0.39,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 49387,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "9",
+          "valuePercentage": 0.53,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 49387,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "3",
+          "valuePercentage": 0.5,
+          "categoryOrder": 5,
+          "order": 92
+        },
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 73180,
+          "isMajor": true,
+          "value": "48%",
+          "valuePercentage": 0.48,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Remates",
+          "competitorId": 73180,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "4",
+          "valuePercentage": 0.57,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Remates a Puerta",
+          "competitorId": 73180,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "2",
+          "valuePercentage": 1,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 73180,
+          "value": "3",
+          "valuePercentage": 0.5,
+          "order": 5,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 73180,
+          "value": "0",
+          "valuePercentage": 0,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 73180,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "1",
+          "valuePercentage": 1,
+          "categoryOrder": 5,
+          "order": 9,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 73180,
+          "value": "74",
+          "valuePercentage": 0.53,
+          "order": 10,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Remates Fuera",
+          "competitorId": 73180,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "2",
+          "valuePercentage": 0.4,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 1
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 73180,
+          "value": "20",
+          "valuePercentage": 0.62,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 73180,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "22",
+          "valuePercentage": 0.61,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 73180,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "8",
+          "valuePercentage": 0.47,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 73180,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "3",
+          "valuePercentage": 0.5,
+          "categoryOrder": 5,
+          "order": 92
+        }
+      ]
+    },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.198Z",
+    "match": "Bolton vs Burnley",
+    "league": "Championship",
+    "gameId": 4745955,
+    "homeId": 118,
+    "awayId": 12,
+    "date": "2026-12-26",
+    "minute": 65,
+    "score": "1-0",
+    "corners": {
+      "home": 6,
+      "away": 1,
+      "total": 7
+    },
+    "projected": {
+      "home": 8,
+      "away": 3,
+      "total": 11
+    },
+    "stats": {
+      "crosses": 34,
+      "shotsInsideBox": 14,
+      "shotsOnTarget": 6,
+      "keyPasses": 17,
+      "bigChances": 7,
+      "attacks": 148,
+      "possession": {
+        "home": 54,
+        "away": 46
+      },
+      "totalShots": 22
+    },
+    "teams": {
+      "home": {
+        "corners": 6,
+        "crosses": 23,
+        "shotsInsideBox": 10,
+        "shotsOnTarget": 5,
+        "keyPasses": 12,
+        "bigChances": 5,
+        "attacks": 77,
+        "totalShots": 17
+      },
+      "away": {
+        "corners": 1,
+        "crosses": 11,
+        "shotsInsideBox": 4,
+        "shotsOnTarget": 1,
+        "keyPasses": 5,
+        "bigChances": 2,
+        "attacks": 71,
+        "totalShots": 5
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Bolton vs Burnley_65",
+    "correct": null,
+    "finalScore": null,
+    "finalCorners": null,
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.265Z",
+    "match": "Western Sydney Wanderers vs Newcastle Jets FC",
+    "league": "A-League",
+    "gameId": 4773505,
+    "homeId": 9949,
+    "awayId": 2203,
+    "date": "2026-12-26",
+    "minute": 90,
+    "score": "4-2",
+    "corners": {
+      "home": 8,
+      "away": 4,
+      "total": 12
+    },
+    "projected": {
+      "home": 8,
+      "away": 4,
+      "total": 12
+    },
+    "stats": {
+      "crosses": 29,
+      "shotsInsideBox": 23,
+      "attacks": 245,
+      "possession": {
+        "home": 54,
+        "away": 46
+      },
+      "totalShots": 39
+    },
+    "teams": {
+      "home": {
+        "corners": 8,
+        "crosses": 17,
+        "shotsInsideBox": 18,
+        "attacks": 149,
+        "totalShots": 28
+      },
+      "away": {
+        "corners": 4,
+        "crosses": 12,
+        "shotsInsideBox": 5,
+        "attacks": 96,
+        "totalShots": 11
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Western Sydney Wanderers vs Newcastle Jets FC_90",
+    "correct": true,
+    "finalScore": {
+      "home": 4,
+      "away": 2
+    },
+    "finalCorners": {
+      "home": {
+        "possession": 54,
+        "totalShots": 28,
+        "shotsOnTarget": 14,
+        "bigChances": 7,
+        "corners": 8,
+        "passesCompleted": 456,
+        "redCards": 0,
+        "attacks": 149,
+        "shotsOffTarget": 7,
+        "blockedShots": 7,
+        "freeKicks": 8,
+        "shotsInsideBox": 18,
+        "totalPasses": 553,
+        "crosses": 17,
+        "throwIns": 23,
+        "keyPasses": 23,
+        "passesFinalThird": 155,
+        "interceptions": 19,
+        "tacklesWon": 21,
+        "clearances": 24,
+        "duelsWon": 55,
+        "aerialDuelsWon": 20,
+        "dribbles": 24,
+        "fouls": 14,
+        "yellowCards": 2
+      },
+      "away": {
+        "possession": 46,
+        "totalShots": 11,
+        "shotsOnTarget": 4,
+        "bigChances": 1,
+        "corners": 4,
+        "passesCompleted": 367,
+        "redCards": 0,
+        "attacks": 96,
+        "shotsOffTarget": 5,
+        "blockedShots": 2,
+        "freeKicks": 14,
+        "shotsInsideBox": 5,
+        "totalPasses": 464,
+        "crosses": 12,
+        "throwIns": 22,
+        "keyPasses": 8,
+        "passesFinalThird": 88,
+        "interceptions": 17,
+        "tacklesWon": 16,
+        "clearances": 32,
+        "duelsWon": 52,
+        "aerialDuelsWon": 20,
+        "dribbles": 24,
+        "fouls": 8,
+        "yellowCards": 3
+      },
+      "raw": [
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 9949,
+          "isMajor": true,
+          "value": "54%",
+          "valuePercentage": 0.54,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Remates",
+          "competitorId": 9949,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "28",
+          "valuePercentage": 0.72,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Remates a Puerta",
+          "competitorId": 9949,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "14",
+          "valuePercentage": 0.78,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 24,
+          "name": "Grandes chances",
+          "competitorId": 9949,
+          "value": "7",
+          "valuePercentage": 0.88,
+          "order": 4,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 9949,
+          "value": "8",
+          "valuePercentage": 0.67,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 9949,
+          "value": "1",
+          "valuePercentage": 0.2,
+          "order": 7,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 19,
+          "name": "Pases completados",
+          "competitorId": 9949,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "456",
+          "valuePercentage": 0.55,
+          "categoryOrder": 2,
+          "order": 8,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 9949,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 9949,
+          "value": "149",
+          "valuePercentage": 0.61,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Remates Fuera",
+          "competitorId": 9949,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "7",
+          "valuePercentage": 0.58,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 1
+        },
+        {
+          "id": 6,
+          "name": "Remates bloqueados",
+          "competitorId": 9949,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "7",
+          "valuePercentage": 0.78,
+          "categoryOrder": 1,
+          "order": 12,
+          "markedTeam": 1
+        },
+        {
+          "id": 25,
+          "name": "Pelotas al poste",
+          "competitorId": 9949,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 1,
+          "order": 13
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 9949,
+          "value": "8",
+          "valuePercentage": 0.36,
+          "order": 15
+        },
+        {
+          "id": 146,
+          "name": "Remates dentro del área",
+          "competitorId": 9949,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "18",
+          "valuePercentage": 0.78,
+          "categoryOrder": 1,
+          "order": 15,
+          "markedTeam": 1
+        },
+        {
+          "id": 21,
+          "name": "Total de pases",
+          "competitorId": 9949,
+          "value": "553",
+          "valuePercentage": 0.54,
+          "order": 16
+        },
+        {
+          "id": 147,
+          "name": "Remates fuera del área",
+          "competitorId": 9949,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "10",
+          "valuePercentage": 0.62,
+          "categoryOrder": 1,
+          "order": 16,
+          "markedTeam": 1
+        },
+        {
+          "id": 36,
+          "name": "Grandes chances perdidas",
+          "competitorId": 9949,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "4",
+          "valuePercentage": 0.8,
+          "categoryOrder": 1,
+          "order": 17,
+          "markedTeam": 2
+        },
+        {
+          "id": 52,
+          "name": "Centros",
+          "competitorId": 9949,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "5/17 (29%)",
+          "valuePercentage": 1,
+          "categoryOrder": 2,
+          "order": 32,
+          "markedTeam": 1
+        },
+        {
+          "id": 148,
+          "name": "Pases en el propio campo",
+          "competitorId": 9949,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "205",
+          "valuePercentage": 0.48,
+          "categoryOrder": 2,
+          "order": 34,
+          "markedTeam": 2
+        },
+        {
+          "id": 149,
+          "name": "Pases en el campo contrario",
+          "competitorId": 9949,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "365",
+          "valuePercentage": 0.59,
+          "categoryOrder": 2,
+          "order": 35,
+          "markedTeam": 1
+        },
+        {
+          "id": 53,
+          "name": "Pases largos completados",
+          "competitorId": 9949,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "16/49 (33%)",
+          "valuePercentage": 0.51,
+          "categoryOrder": 2,
+          "order": 36,
+          "markedTeam": 1
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 9949,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "23",
+          "valuePercentage": 0.51,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 1
+        },
+        {
+          "id": 46,
+          "name": "Pases claves",
+          "competitorId": 9949,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "23",
+          "valuePercentage": 0.74,
+          "categoryOrder": 2,
+          "order": 39,
+          "markedTeam": 1
+        },
+        {
+          "id": 80,
+          "name": "Pases en el último tercio",
+          "competitorId": 9949,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "155",
+          "valuePercentage": 0.64,
+          "categoryOrder": 2,
+          "order": 40,
+          "markedTeam": 1
+        },
+        {
+          "id": 81,
+          "name": "Pases hacia atrás",
+          "competitorId": 9949,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "92",
+          "valuePercentage": 0.59,
+          "categoryOrder": 2,
+          "order": 41,
+          "markedTeam": 1
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 9949,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "8",
+          "valuePercentage": 0.5,
+          "categoryOrder": 2,
+          "order": 42
+        },
+        {
+          "id": 41,
+          "name": "Intercepciones",
+          "competitorId": 9949,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "19",
+          "valuePercentage": 0.53,
+          "categoryOrder": 3,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 23,
+          "name": "Salvadas de Portero",
+          "competitorId": 9949,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "3",
+          "valuePercentage": 0.23,
+          "categoryOrder": 3,
+          "order": 52,
+          "markedTeam": 2
+        },
+        {
+          "id": 51,
+          "name": "Barridas ganadas",
+          "competitorId": 9949,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "9/21 (43%)",
+          "valuePercentage": 0.46,
+          "categoryOrder": 3,
+          "order": 53,
+          "markedTeam": 2
+        },
+        {
+          "id": 40,
+          "name": "Despejes",
+          "competitorId": 9949,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "24",
+          "valuePercentage": 0.43,
+          "categoryOrder": 3,
+          "order": 56,
+          "markedTeam": 2
+        },
+        {
+          "id": 66,
+          "name": "Error que llevó al gol",
+          "competitorId": 9949,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "1",
+          "valuePercentage": 0.33,
+          "categoryOrder": 3,
+          "order": 57,
+          "markedTeam": 1
+        },
+        {
+          "id": 150,
+          "name": "Duelos ganados",
+          "competitorId": 9949,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "55",
+          "valuePercentage": 0.51,
+          "categoryOrder": 4,
+          "order": 71,
+          "markedTeam": 1
+        },
+        {
+          "id": 56,
+          "name": "Duelos aéreos (ganados)",
+          "competitorId": 9949,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "11/20 (55%)",
+          "valuePercentage": 0.55,
+          "categoryOrder": 4,
+          "order": 72,
+          "markedTeam": 1
+        },
+        {
+          "id": 55,
+          "name": "Duelos en el suelo (ganados)",
+          "competitorId": 9949,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "44/87 (51%)",
+          "valuePercentage": 0.51,
+          "categoryOrder": 4,
+          "order": 73,
+          "markedTeam": 1
+        },
+        {
+          "id": 37,
+          "name": "Faltas recibidas",
+          "competitorId": 9949,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "8",
+          "valuePercentage": 0.36,
+          "categoryOrder": 4,
+          "order": 75,
+          "markedTeam": 2
+        },
+        {
+          "id": 54,
+          "name": "Regates",
+          "competitorId": 9949,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "15/24 (62%)",
+          "valuePercentage": 0.53,
+          "categoryOrder": 4,
+          "order": 76,
+          "markedTeam": 1
+        },
+        {
+          "id": 60,
+          "name": "Regateado",
+          "competitorId": 9949,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "9",
+          "valuePercentage": 0.45,
+          "categoryOrder": 4,
+          "order": 76,
+          "markedTeam": 1
+        },
+        {
+          "id": 84,
+          "name": "Posesiones ganadas en el último tercio",
+          "competitorId": 9949,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "12",
+          "valuePercentage": 0.71,
+          "categoryOrder": 4,
+          "order": 77,
+          "markedTeam": 1
+        },
+        {
+          "id": 73,
+          "name": "Posesiones perdidas",
+          "competitorId": 9949,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "148",
+          "valuePercentage": 0.48,
+          "categoryOrder": 4,
+          "order": 78,
+          "markedTeam": 1
+        },
+        {
+          "id": 12,
+          "name": "Faltas",
+          "competitorId": 9949,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "14",
+          "valuePercentage": 0.64,
+          "categoryOrder": 5,
+          "order": 91,
+          "markedTeam": 2
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 9949,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "2",
+          "valuePercentage": 0.4,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 1
+        },
+        {
+          "id": 29,
+          "name": "Sustituciones",
+          "competitorId": 9949,
+          "value": "4",
+          "valuePercentage": 0.44,
+          "order": 99
+        },
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 2203,
+          "isMajor": true,
+          "value": "46%",
+          "valuePercentage": 0.46,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Remates",
+          "competitorId": 2203,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "11",
+          "valuePercentage": 0.28,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Remates a Puerta",
+          "competitorId": 2203,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "4",
+          "valuePercentage": 0.22,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 24,
+          "name": "Grandes chances",
+          "competitorId": 2203,
+          "value": "1",
+          "valuePercentage": 0.12,
+          "order": 4,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 2203,
+          "value": "4",
+          "valuePercentage": 0.33,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 2203,
+          "value": "4",
+          "valuePercentage": 0.8,
+          "order": 7,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 19,
+          "name": "Pases completados",
+          "competitorId": 2203,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "367",
+          "valuePercentage": 0.45,
+          "categoryOrder": 2,
+          "order": 8,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 2203,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 2203,
+          "value": "96",
+          "valuePercentage": 0.39,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Remates Fuera",
+          "competitorId": 2203,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "5",
+          "valuePercentage": 0.42,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 1
+        },
+        {
+          "id": 6,
+          "name": "Remates bloqueados",
+          "competitorId": 2203,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "2",
+          "valuePercentage": 0.22,
+          "categoryOrder": 1,
+          "order": 12,
+          "markedTeam": 1
+        },
+        {
+          "id": 25,
+          "name": "Pelotas al poste",
+          "competitorId": 2203,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 1,
+          "order": 13
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 2203,
+          "value": "14",
+          "valuePercentage": 0.64,
+          "order": 15
+        },
+        {
+          "id": 146,
+          "name": "Remates dentro del área",
+          "competitorId": 2203,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "5",
+          "valuePercentage": 0.22,
+          "categoryOrder": 1,
+          "order": 15,
+          "markedTeam": 1
+        },
+        {
+          "id": 21,
+          "name": "Total de pases",
+          "competitorId": 2203,
+          "value": "464",
+          "valuePercentage": 0.46,
+          "order": 16
+        },
+        {
+          "id": 147,
+          "name": "Remates fuera del área",
+          "competitorId": 2203,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "6",
+          "valuePercentage": 0.38,
+          "categoryOrder": 1,
+          "order": 16,
+          "markedTeam": 1
+        },
+        {
+          "id": 36,
+          "name": "Grandes chances perdidas",
+          "competitorId": 2203,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "1",
+          "valuePercentage": 0.2,
+          "categoryOrder": 1,
+          "order": 17,
+          "markedTeam": 2
+        },
+        {
+          "id": 52,
+          "name": "Centros",
+          "competitorId": 2203,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "0/12 (0%)",
+          "valuePercentage": 0,
+          "categoryOrder": 2,
+          "order": 32,
+          "markedTeam": 1
+        },
+        {
+          "id": 148,
+          "name": "Pases en el propio campo",
+          "competitorId": 2203,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "224",
+          "valuePercentage": 0.52,
+          "categoryOrder": 2,
+          "order": 34,
+          "markedTeam": 2
+        },
+        {
+          "id": 149,
+          "name": "Pases en el campo contrario",
+          "competitorId": 2203,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "252",
+          "valuePercentage": 0.41,
+          "categoryOrder": 2,
+          "order": 35,
+          "markedTeam": 1
+        },
+        {
+          "id": 53,
+          "name": "Pases largos completados",
+          "competitorId": 2203,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "14/44 (32%)",
+          "valuePercentage": 0.49,
+          "categoryOrder": 2,
+          "order": 36,
+          "markedTeam": 1
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 2203,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "22",
+          "valuePercentage": 0.49,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 1
+        },
+        {
+          "id": 46,
+          "name": "Pases claves",
+          "competitorId": 2203,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "8",
+          "valuePercentage": 0.26,
+          "categoryOrder": 2,
+          "order": 39,
+          "markedTeam": 1
+        },
+        {
+          "id": 80,
+          "name": "Pases en el último tercio",
+          "competitorId": 2203,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "88",
+          "valuePercentage": 0.36,
+          "categoryOrder": 2,
+          "order": 40,
+          "markedTeam": 1
+        },
+        {
+          "id": 81,
+          "name": "Pases hacia atrás",
+          "competitorId": 2203,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "64",
+          "valuePercentage": 0.41,
+          "categoryOrder": 2,
+          "order": 41,
+          "markedTeam": 1
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 2203,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "8",
+          "valuePercentage": 0.5,
+          "categoryOrder": 2,
+          "order": 42
+        },
+        {
+          "id": 41,
+          "name": "Intercepciones",
+          "competitorId": 2203,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "17",
+          "valuePercentage": 0.47,
+          "categoryOrder": 3,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 23,
+          "name": "Salvadas de Portero",
+          "competitorId": 2203,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "10",
+          "valuePercentage": 0.77,
+          "categoryOrder": 3,
+          "order": 52,
+          "markedTeam": 2
+        },
+        {
+          "id": 51,
+          "name": "Barridas ganadas",
+          "competitorId": 2203,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "8/16 (50%)",
+          "valuePercentage": 0.54,
+          "categoryOrder": 3,
+          "order": 53,
+          "markedTeam": 2
+        },
+        {
+          "id": 40,
+          "name": "Despejes",
+          "competitorId": 2203,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "32",
+          "valuePercentage": 0.57,
+          "categoryOrder": 3,
+          "order": 56,
+          "markedTeam": 2
+        },
+        {
+          "id": 66,
+          "name": "Error que llevó al gol",
+          "competitorId": 2203,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "2",
+          "valuePercentage": 0.67,
+          "categoryOrder": 3,
+          "order": 57,
+          "markedTeam": 1
+        },
+        {
+          "id": 150,
+          "name": "Duelos ganados",
+          "competitorId": 2203,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "52",
+          "valuePercentage": 0.49,
+          "categoryOrder": 4,
+          "order": 71,
+          "markedTeam": 1
+        },
+        {
+          "id": 56,
+          "name": "Duelos aéreos (ganados)",
+          "competitorId": 2203,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "9/20 (45%)",
+          "valuePercentage": 0.45,
+          "categoryOrder": 4,
+          "order": 72,
+          "markedTeam": 1
+        },
+        {
+          "id": 55,
+          "name": "Duelos en el suelo (ganados)",
+          "competitorId": 2203,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "43/87 (49%)",
+          "valuePercentage": 0.49,
+          "categoryOrder": 4,
+          "order": 73,
+          "markedTeam": 1
+        },
+        {
+          "id": 37,
+          "name": "Faltas recibidas",
+          "competitorId": 2203,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "14",
+          "valuePercentage": 0.64,
+          "categoryOrder": 4,
+          "order": 75,
+          "markedTeam": 2
+        },
+        {
+          "id": 54,
+          "name": "Regates",
+          "competitorId": 2203,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "13/24 (54%)",
+          "valuePercentage": 0.47,
+          "categoryOrder": 4,
+          "order": 76,
+          "markedTeam": 1
+        },
+        {
+          "id": 60,
+          "name": "Regateado",
+          "competitorId": 2203,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "11",
+          "valuePercentage": 0.55,
+          "categoryOrder": 4,
+          "order": 76,
+          "markedTeam": 1
+        },
+        {
+          "id": 84,
+          "name": "Posesiones ganadas en el último tercio",
+          "competitorId": 2203,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "5",
+          "valuePercentage": 0.29,
+          "categoryOrder": 4,
+          "order": 77,
+          "markedTeam": 1
+        },
+        {
+          "id": 73,
+          "name": "Posesiones perdidas",
+          "competitorId": 2203,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "161",
+          "valuePercentage": 0.52,
+          "categoryOrder": 4,
+          "order": 78,
+          "markedTeam": 1
+        },
+        {
+          "id": 12,
+          "name": "Faltas",
+          "competitorId": 2203,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "8",
+          "valuePercentage": 0.36,
+          "categoryOrder": 5,
+          "order": 91,
+          "markedTeam": 2
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 2203,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "3",
+          "valuePercentage": 0.6,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 1
+        },
+        {
+          "id": 29,
+          "name": "Sustituciones",
+          "competitorId": 2203,
+          "value": "5",
+          "valuePercentage": 0.56,
+          "order": 99
+        }
+      ]
+    },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.277Z",
+    "match": "Eastleigh vs Worthing United",
+    "league": "Liga Nacional",
+    "gameId": 4765370,
+    "homeId": 10014,
+    "awayId": 21588,
+    "date": "2026-12-26",
+    "minute": 63,
+    "score": "0-0",
+    "corners": {
+      "home": 3,
+      "away": 8,
+      "total": 11
+    },
+    "projected": {
+      "home": 6,
+      "away": 12,
+      "total": 14
+    },
+    "stats": {
+      "crosses": 31,
+      "shotsInsideBox": 5,
+      "shotsOnTarget": 3,
+      "keyPasses": 0,
+      "bigChances": 0,
+      "attacks": 122,
+      "possession": {
+        "home": 30,
+        "away": 70
+      },
+      "totalShots": 8
+    },
+    "teams": {
+      "home": {
+        "corners": 3,
+        "crosses": 13,
+        "shotsInsideBox": 1,
+        "shotsOnTarget": 1,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 50,
+        "totalShots": 2
+      },
+      "away": {
+        "corners": 8,
+        "crosses": 18,
+        "shotsInsideBox": 4,
+        "shotsOnTarget": 2,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 72,
+        "totalShots": 6
+      }
+    },
+    "teamAlerts": [
+      {
+        "team": "Eastleigh",
+        "line": 3.5,
+        "prob": 79,
+        "current": 3,
+        "projected": 6,
+        "side": "home",
+        "reasoning": "Eastleigh 13 centros, 1 tiros área, 30% posesión | empate, busca el gol"
+      }
+    ],
+    "totalAlerts": [],
+    "key": "Eastleigh vs Worthing United_63",
+    "correct": null,
+    "finalScore": null,
+    "finalCorners": null,
+    "_sentAlerts": [
+      "Eastleigh_O3.5"
+    ],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.341Z",
+    "match": "Hapoel Kfar Saba Sub19 vs Maccabi Petach Tikva Sub19",
+    "league": "Youth",
+    "gameId": 4820927,
+    "homeId": 8188,
+    "awayId": 8183,
+    "date": "2026-12-26",
+    "minute": 90,
+    "score": "1-1",
+    "corners": {
+      "home": 7,
+      "away": 3,
+      "total": 10
+    },
+    "projected": {
+      "home": 7,
+      "away": 3,
+      "total": 10
+    },
+    "stats": {
+      "crosses": 0,
+      "shotsInsideBox": 0,
+      "attacks": 174,
+      "possession": {
+        "home": 46,
+        "away": 54
+      },
+      "totalShots": 0
+    },
+    "teams": {
+      "home": {
+        "corners": 7,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 82,
+        "totalShots": 0
+      },
+      "away": {
+        "corners": 3,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 92,
+        "totalShots": 0
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Hapoel Kfar Saba Sub19 vs Maccabi Petach Tikva Sub19_90",
+    "correct": true,
+    "finalScore": {
+      "home": 1,
+      "away": 1
+    },
+    "finalCorners": {
+      "home": {
+        "possession": 46,
+        "corners": 7,
+        "redCards": 0,
+        "attacks": 82,
+        "freeKicks": 11,
+        "throwIns": 32,
+        "yellowCards": 5,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "away": {
+        "possession": 54,
+        "corners": 3,
+        "redCards": 1,
+        "attacks": 92,
+        "freeKicks": 19,
+        "throwIns": 35,
+        "yellowCards": 4,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "raw": [
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 8188,
+          "isMajor": true,
+          "value": "46%",
+          "valuePercentage": 0.46,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 8188,
+          "value": "7",
+          "valuePercentage": 0.7,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 8188,
+          "value": "1",
+          "valuePercentage": 0.5,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 8188,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 8188,
+          "value": "82",
+          "valuePercentage": 0.47,
+          "order": 10,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 8188,
+          "value": "11",
+          "valuePercentage": 0.37,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 8188,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "32",
+          "valuePercentage": 0.48,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 8188,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "3",
+          "valuePercentage": 0.6,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 8188,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "5",
+          "valuePercentage": 0.56,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 2
+        },
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 8183,
+          "isMajor": true,
+          "value": "54%",
+          "valuePercentage": 0.54,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 8183,
+          "value": "3",
+          "valuePercentage": 0.3,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 8183,
+          "value": "1",
+          "valuePercentage": 0.5,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 8183,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "1",
+          "valuePercentage": 1,
+          "categoryOrder": 5,
+          "order": 9,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 8183,
+          "value": "92",
+          "valuePercentage": 0.53,
+          "order": 10,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 8183,
+          "value": "19",
+          "valuePercentage": 0.63,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 8183,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "35",
+          "valuePercentage": 0.52,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 8183,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "2",
+          "valuePercentage": 0.4,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 8183,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "4",
+          "valuePercentage": 0.44,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 2
+        }
+      ]
+    },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.359Z",
+    "match": "Aldershot Town vs Woking",
+    "league": "Liga Nacional",
+    "gameId": 4765373,
+    "homeId": 76,
+    "awayId": 90,
+    "date": "2026-12-26",
+    "minute": 62,
+    "score": "1-1",
+    "corners": {
+      "home": 2,
+      "away": 7,
+      "total": 9
+    },
+    "projected": {
+      "home": 4,
+      "away": 12,
+      "total": 14
+    },
+    "stats": {
+      "crosses": 44,
+      "shotsInsideBox": 9,
+      "shotsOnTarget": 8,
+      "keyPasses": 0,
+      "bigChances": 0,
+      "attacks": 173,
+      "possession": {
+        "home": 42,
+        "away": 58
+      },
+      "totalShots": 15
+    },
+    "teams": {
+      "home": {
+        "corners": 2,
+        "crosses": 22,
+        "shotsInsideBox": 3,
+        "shotsOnTarget": 1,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 87,
+        "totalShots": 5
+      },
+      "away": {
+        "corners": 7,
+        "crosses": 22,
+        "shotsInsideBox": 6,
+        "shotsOnTarget": 7,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 86,
+        "totalShots": 10
+      }
+    },
+    "teamAlerts": [
+      {
+        "team": "Woking",
+        "line": 7.5,
+        "prob": 86,
+        "current": 7,
+        "projected": 12,
+        "side": "away",
+        "reasoning": "Woking 22 centros, 6 tiros área, 58% posesión | empate, busca el gol"
+      }
+    ],
+    "totalAlerts": [
+      {
+        "line": 10.5,
+        "prob": 77,
+        "current": 9,
+        "projected": 14
+      }
+    ],
+    "key": "Aldershot Town vs Woking_62",
+    "correct": null,
+    "finalScore": null,
+    "finalCorners": null,
+    "_sentAlerts": [
+      "Woking_O7.5",
+      "Total_O10.5"
+    ],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.442Z",
+    "match": "Hebburn Town vs South Shields",
+    "league": "National League N/S - Temporada",
+    "gameId": 4766196,
+    "homeId": 21425,
+    "awayId": 31195,
+    "date": "2026-12-26",
+    "minute": 64,
+    "score": "0-1",
+    "corners": {
+      "home": 2,
+      "away": 3,
+      "total": 5
+    },
+    "projected": {
+      "home": 4,
+      "away": 5,
+      "total": 9
+    },
+    "stats": {
+      "crosses": 30,
+      "shotsInsideBox": 5,
+      "shotsOnTarget": 3,
+      "keyPasses": 0,
+      "bigChances": 0,
+      "attacks": 118,
+      "possession": {
+        "home": 33,
+        "away": 67
+      },
+      "totalShots": 8
+    },
+    "teams": {
+      "home": {
+        "corners": 2,
+        "crosses": 14,
+        "shotsInsideBox": 3,
+        "shotsOnTarget": 1,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 54,
+        "totalShots": 5
+      },
+      "away": {
+        "corners": 3,
+        "crosses": 16,
+        "shotsInsideBox": 2,
+        "shotsOnTarget": 2,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 64,
+        "totalShots": 3
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Hebburn Town vs South Shields_64",
+    "correct": null,
+    "finalScore": null,
+    "finalCorners": null,
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.444Z",
+    "match": "Hapoel Beer Sheva Sub19 vs Hapoel Ra'anana Sub19",
+    "league": "Youth",
+    "gameId": 4820931,
+    "homeId": 8382,
+    "awayId": 8178,
+    "date": "2026-12-26",
+    "minute": 90,
+    "score": "4-3",
+    "corners": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+    },
+    "projected": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+    },
+    "stats": {
+      "crosses": 0,
+      "shotsInsideBox": 0,
+      "attacks": 247,
+      "possession": {
+        "home": 54,
+        "away": 46
+      },
+      "totalShots": 0
+    },
+    "teams": {
+      "home": {
+        "corners": 6,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 122,
+        "totalShots": 0
+      },
+      "away": {
+        "corners": 4,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 125,
+        "totalShots": 0
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Hapoel Beer Sheva Sub19 vs Hapoel Ra'anana Sub19_90",
+    "correct": true,
+    "finalScore": {
+      "home": 4,
+      "away": 3
+    },
+    "finalCorners": {
+      "home": {
+        "possession": 54,
+        "corners": 6,
+        "redCards": 0,
+        "attacks": 122,
+        "freeKicks": 18,
+        "throwIns": 19,
+        "yellowCards": 1,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "away": {
+        "possession": 46,
+        "corners": 4,
+        "redCards": 0,
+        "attacks": 125,
+        "freeKicks": 9,
+        "throwIns": 29,
+        "yellowCards": 3,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "raw": [
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 8382,
+          "isMajor": true,
+          "value": "54%",
+          "valuePercentage": 0.54,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 8382,
+          "value": "6",
+          "valuePercentage": 0.6,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 8382,
+          "value": "6",
+          "valuePercentage": 1,
+          "order": 7,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 8382,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 8382,
+          "value": "122",
+          "valuePercentage": 0.49,
+          "order": 10,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 8382,
+          "value": "18",
+          "valuePercentage": 0.67,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 8382,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "19",
+          "valuePercentage": 0.4,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 8382,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "1",
+          "valuePercentage": 0.14,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 2
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 8382,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "1",
+          "valuePercentage": 0.25,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 1
+        },
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 8178,
+          "isMajor": true,
+          "value": "46%",
+          "valuePercentage": 0.46,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 8178,
+          "value": "4",
+          "valuePercentage": 0.4,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 8178,
+          "value": "0",
+          "valuePercentage": 0,
+          "order": 7,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 8178,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 8178,
+          "value": "125",
+          "valuePercentage": 0.51,
+          "order": 10,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 8178,
+          "value": "9",
+          "valuePercentage": 0.33,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 8178,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "29",
+          "valuePercentage": 0.6,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 8178,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "6",
+          "valuePercentage": 0.86,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 2
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 8178,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "3",
+          "valuePercentage": 0.75,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 1
+        }
+      ]
+    },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.522Z",
+    "match": "Maccabi Hertzliya Sub19 vs Kiryat Shmona Sub19",
+    "league": "Youth",
+    "gameId": 4820926,
+    "homeId": 8556,
+    "awayId": 8186,
+    "date": "2026-12-26",
+    "minute": 90,
+    "score": "1-1",
+    "corners": {
+      "home": 4,
+      "away": 9,
+      "total": 13
+    },
+    "projected": {
+      "home": 4,
+      "away": 9,
+      "total": 13
+    },
+    "stats": {
+      "crosses": 0,
+      "shotsInsideBox": 0,
+      "attacks": 165,
+      "possession": {
+        "home": 45,
+        "away": 55
+      },
+      "totalShots": 0
+    },
+    "teams": {
+      "home": {
+        "corners": 4,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 83,
+        "totalShots": 0
+      },
+      "away": {
+        "corners": 9,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 82,
+        "totalShots": 0
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Maccabi Hertzliya Sub19 vs Kiryat Shmona Sub19_90",
+    "correct": true,
+    "finalScore": {
+      "home": 1,
+      "away": 1
+    },
+    "finalCorners": {
+      "home": {
+        "possession": 45,
+        "corners": 4,
+        "redCards": 0,
+        "attacks": 83,
+        "freeKicks": 16,
+        "throwIns": 20,
+        "yellowCards": 7,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "away": {
+        "possession": 55,
+        "corners": 9,
+        "redCards": 0,
+        "attacks": 82,
+        "freeKicks": 18,
+        "throwIns": 24,
+        "yellowCards": 1,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "raw": [
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 8556,
+          "isMajor": true,
+          "value": "45%",
+          "valuePercentage": 0.45,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 8556,
+          "value": "4",
+          "valuePercentage": 0.31,
+          "order": 5,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 8556,
+          "value": "0",
+          "valuePercentage": 0,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 8556,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 8556,
+          "value": "83",
+          "valuePercentage": 0.5,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 8556,
+          "value": "16",
+          "valuePercentage": 0.47,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 8556,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "20",
+          "valuePercentage": 0.45,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 8556,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "5",
+          "valuePercentage": 0.71,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 8556,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "7",
+          "valuePercentage": 0.88,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 2
+        },
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 8186,
+          "isMajor": true,
+          "value": "55%",
+          "valuePercentage": 0.55,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 8186,
+          "value": "9",
+          "valuePercentage": 0.69,
+          "order": 5,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 8186,
+          "value": "0",
+          "valuePercentage": 0,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 8186,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 8186,
+          "value": "82",
+          "valuePercentage": 0.5,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 8186,
+          "value": "18",
+          "valuePercentage": 0.53,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 8186,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "24",
+          "valuePercentage": 0.55,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 8186,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "2",
+          "valuePercentage": 0.29,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 8186,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "1",
+          "valuePercentage": 0.12,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 2
+        }
+      ]
+    },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.524Z",
+    "match": "Chiangrai United vs Rayong FC",
+    "league": "Premier",
+    "gameId": 4777430,
+    "homeId": 8403,
+    "awayId": 12094,
+    "date": "2026-12-26",
+    "minute": 63,
+    "score": "1-0",
+    "corners": {
+      "home": 4,
+      "away": 1,
+      "total": 5
+    },
+    "projected": {
+      "home": 6,
+      "away": 2,
+      "total": 8
+    },
+    "stats": {
+      "crosses": 27,
+      "shotsInsideBox": 12,
+      "shotsOnTarget": 5,
+      "keyPasses": 0,
+      "bigChances": 0,
+      "attacks": 108,
+      "possession": {
+        "home": 58,
+        "away": 42
+      },
+      "totalShots": 20
+    },
+    "teams": {
+      "home": {
+        "corners": 4,
+        "crosses": 17,
+        "shotsInsideBox": 8,
+        "shotsOnTarget": 3,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 69,
+        "totalShots": 14
+      },
+      "away": {
+        "corners": 1,
+        "crosses": 10,
+        "shotsInsideBox": 4,
+        "shotsOnTarget": 2,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 39,
+        "totalShots": 6
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Chiangrai United vs Rayong FC_63",
+    "correct": null,
+    "finalScore": null,
+    "finalCorners": null,
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.617Z",
+    "match": "Sopoti Librazhd vs KS Pogradeci",
+    "league": "Kategoria e Parë",
+    "gameId": 4815707,
+    "homeId": 20704,
+    "awayId": 16060,
+    "date": "2026-12-26",
+    "minute": 61,
+    "score": "0-1",
+    "corners": {
+      "home": 3,
+      "away": 4,
+      "total": 7
+    },
+    "projected": {
+      "home": 6,
+      "away": 6,
+      "total": 12
+    },
+    "stats": {
+      "crosses": 29,
+      "shotsInsideBox": 10,
+      "shotsOnTarget": 7,
+      "keyPasses": 0,
+      "bigChances": 0,
+      "attacks": 117,
+      "possession": {
+        "home": 38,
+        "away": 62
+      },
+      "totalShots": 16
+    },
+    "teams": {
+      "home": {
+        "corners": 3,
+        "crosses": 12,
+        "shotsInsideBox": 2,
+        "shotsOnTarget": 1,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 48,
+        "totalShots": 3
+      },
+      "away": {
+        "corners": 4,
+        "crosses": 17,
+        "shotsInsideBox": 8,
+        "shotsOnTarget": 6,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 69,
+        "totalShots": 13
+      }
+    },
+    "teamAlerts": [
+      {
+        "team": "Sopoti Librazhd",
+        "line": 3.5,
+        "prob": 79,
+        "current": 3,
+        "projected": 6,
+        "side": "home",
+        "reasoning": "Sopoti Librazhd 12 centros, 2 tiros área, 38% posesión | va perdiendo, necesita atacar"
+      }
+    ],
+    "totalAlerts": [],
+    "key": "Sopoti Librazhd vs KS Pogradeci_61",
+    "correct": null,
+    "finalScore": null,
+    "finalCorners": null,
+    "_sentAlerts": [
+      "Sopoti Librazhd_O3.5"
+    ],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.693Z",
+    "match": "Bnei Mejar vs Hapoel Ihud Bnei Sumei FC",
+    "league": "Division 4 - Regular",
+    "gameId": 4932142,
+    "homeId": 8130,
+    "awayId": 7896,
+    "date": "2026-12-26",
+    "minute": 90,
+    "score": "2-3",
+    "corners": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+    },
+    "projected": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+    },
+    "stats": {
+      "crosses": 0,
+      "shotsInsideBox": 0,
+      "attacks": 180,
+      "possession": {
+        "home": 37,
+        "away": 63
+      },
+      "totalShots": 0
+    },
+    "teams": {
+      "home": {
+        "corners": 6,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 83,
+        "totalShots": 0
+      },
+      "away": {
+        "corners": 4,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 97,
+        "totalShots": 0
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Bnei Mejar vs Hapoel Ihud Bnei Sumei FC_90",
+    "correct": true,
+    "finalScore": {
+      "home": 2,
+      "away": 3
+    },
+    "finalCorners": {
+      "home": {
+        "possession": 37,
+        "corners": 6,
+        "redCards": 0,
+        "attacks": 83,
+        "freeKicks": 10,
+        "throwIns": 34,
+        "yellowCards": 3,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "away": {
+        "possession": 63,
+        "corners": 4,
+        "redCards": 0,
+        "attacks": 97,
+        "freeKicks": 13,
+        "throwIns": 32,
+        "yellowCards": 5,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "raw": [
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 8130,
+          "isMajor": true,
+          "value": "37%",
+          "valuePercentage": 0.37,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 8130,
+          "value": "6",
+          "valuePercentage": 0.6,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 8130,
+          "value": "2",
+          "valuePercentage": 0.67,
+          "order": 7,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 8130,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 8130,
+          "value": "83",
+          "valuePercentage": 0.46,
+          "order": 10,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 8130,
+          "value": "10",
+          "valuePercentage": 0.43,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 8130,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "34",
+          "valuePercentage": 0.52,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 1
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 8130,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "14",
+          "valuePercentage": 0.67,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 8130,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "3",
+          "valuePercentage": 0.38,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 1
+        },
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 7896,
+          "isMajor": true,
+          "value": "63%",
+          "valuePercentage": 0.63,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 7896,
+          "value": "4",
+          "valuePercentage": 0.4,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 7896,
+          "value": "1",
+          "valuePercentage": 0.33,
+          "order": 7,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 7896,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 7896,
+          "value": "97",
+          "valuePercentage": 0.54,
+          "order": 10,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 7896,
+          "value": "13",
+          "valuePercentage": 0.57,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 7896,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "32",
+          "valuePercentage": 0.48,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 1
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 7896,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "7",
+          "valuePercentage": 0.33,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 7896,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "5",
+          "valuePercentage": 0.62,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 1
+        }
+      ]
+    },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.782Z",
+    "match": "Hapoel Rishon LeZion Sub19 vs Hapoel Tel Aviv Sub19",
+    "league": "Youth",
+    "gameId": 4820924,
+    "homeId": 8173,
+    "awayId": 8175,
+    "date": "2026-12-26",
+    "minute": 90,
+    "score": "1-2",
+    "corners": {
+      "home": 5,
+      "away": 4,
+      "total": 9
+    },
+    "projected": {
+      "home": 5,
+      "away": 4,
+      "total": 9
+    },
+    "stats": {
+      "crosses": 0,
+      "shotsInsideBox": 0,
+      "attacks": 0,
+      "possession": {
+        "home": 51,
+        "away": 49
+      },
+      "totalShots": 0
+    },
+    "teams": {
+      "home": {
+        "corners": 5,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 0,
+        "totalShots": 0
+      },
+      "away": {
+        "corners": 4,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 0,
+        "totalShots": 0
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Hapoel Rishon LeZion Sub19 vs Hapoel Tel Aviv Sub19_90",
+    "correct": true,
+    "finalScore": {
+      "home": 1,
+      "away": 2
+    },
+    "finalCorners": {
+      "home": {
+        "possession": 51,
+        "corners": 5,
+        "redCards": 0,
+        "attacks": 0,
+        "freeKicks": 11,
+        "throwIns": 24,
+        "yellowCards": 2,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "away": {
+        "possession": 49,
+        "corners": 4,
+        "redCards": 0,
+        "attacks": 0,
+        "freeKicks": 13,
+        "throwIns": 21,
+        "yellowCards": 3,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "raw": [
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 8173,
+          "isMajor": true,
+          "value": "51%",
+          "valuePercentage": 0.51,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 8173,
+          "value": "5",
+          "valuePercentage": 0.56,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 8173,
+          "value": "2",
+          "valuePercentage": 0.67,
+          "order": 7,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 8173,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 8173,
+          "value": "0",
+          "valuePercentage": 0,
+          "order": 10,
+          "isTop": true
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 8173,
+          "value": "11",
+          "valuePercentage": 0.46,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 8173,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "24",
+          "valuePercentage": 0.53,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 1
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 8173,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "6",
+          "valuePercentage": 0.55,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 8173,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "2",
+          "valuePercentage": 0.4,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 1
+        },
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 8175,
+          "isMajor": true,
+          "value": "49%",
+          "valuePercentage": 0.49,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 8175,
+          "value": "4",
+          "valuePercentage": 0.44,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 8175,
+          "value": "1",
+          "valuePercentage": 0.33,
+          "order": 7,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 8175,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 8175,
+          "value": "0",
+          "valuePercentage": 0,
+          "order": 10,
+          "isTop": true
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 8175,
+          "value": "13",
+          "valuePercentage": 0.54,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 8175,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "21",
+          "valuePercentage": 0.47,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 1
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 8175,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "5",
+          "valuePercentage": 0.45,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 8175,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "3",
+          "valuePercentage": 0.6,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 1
+        }
+      ]
+    },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.786Z",
+    "match": "Bylis Ballsh vs Korabi Peshkopi",
+    "league": "Kategoria e Parë",
+    "gameId": 4815710,
+    "homeId": 16049,
+    "awayId": 27027,
+    "date": "2026-12-26",
+    "minute": 63,
+    "score": "1-0",
+    "corners": {
+      "home": 7,
+      "away": 0,
+      "total": 7
+    },
+    "projected": {
+      "home": 9,
+      "away": 0,
+      "total": 9
+    },
+    "stats": {
+      "crosses": 27,
+      "shotsInsideBox": 9,
+      "shotsOnTarget": 7,
+      "keyPasses": 0,
+      "bigChances": 0,
+      "attacks": 109,
+      "possession": {
+        "home": 50,
+        "away": 50
+      },
+      "totalShots": 16
+    },
+    "teams": {
+      "home": {
+        "corners": 7,
+        "crosses": 16,
+        "shotsInsideBox": 7,
+        "shotsOnTarget": 5,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 65,
+        "totalShots": 12
+      },
+      "away": {
+        "corners": 0,
+        "crosses": 11,
+        "shotsInsideBox": 2,
+        "shotsOnTarget": 2,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 44,
+        "totalShots": 4
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Bylis Ballsh vs Korabi Peshkopi_63",
+    "correct": null,
+    "finalScore": null,
+    "finalCorners": null,
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.862Z",
+    "match": "Maccabi Tel Aviv Sub19 vs Maccabi Haifa Sub19",
+    "league": "Youth",
+    "gameId": 4820928,
+    "homeId": 8182,
+    "awayId": 8181,
+    "date": "2026-12-26",
+    "minute": 90,
+    "score": "1-2",
+    "corners": {
+      "home": 2,
+      "away": 8,
+      "total": 10
+    },
+    "projected": {
+      "home": 2,
+      "away": 8,
+      "total": 10
+    },
+    "stats": {
+      "crosses": 0,
+      "shotsInsideBox": 0,
+      "attacks": 123,
+      "possession": {
+        "home": 48,
+        "away": 52
+      },
+      "totalShots": 0
+    },
+    "teams": {
+      "home": {
+        "corners": 2,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 60,
+        "totalShots": 0
+      },
+      "away": {
+        "corners": 8,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 63,
+        "totalShots": 0
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Maccabi Tel Aviv Sub19 vs Maccabi Haifa Sub19_90",
+    "correct": true,
+    "finalScore": {
+      "home": 1,
+      "away": 2
+    },
+    "finalCorners": {
+      "home": {
+        "possession": 48,
+        "corners": 2,
+        "redCards": 0,
+        "attacks": 60,
+        "freeKicks": 24,
+        "throwIns": 27,
+        "yellowCards": 4,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "away": {
+        "possession": 52,
+        "corners": 8,
+        "redCards": 0,
+        "attacks": 63,
+        "freeKicks": 18,
+        "throwIns": 35,
+        "yellowCards": 5,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "raw": [
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 8182,
+          "isMajor": true,
+          "value": "48%",
+          "valuePercentage": 0.48,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 8182,
+          "value": "2",
+          "valuePercentage": 0.2,
+          "order": 5,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 8182,
+          "value": "2",
+          "valuePercentage": 0.4,
+          "order": 7,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 8182,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 8182,
+          "value": "60",
+          "valuePercentage": 0.49,
+          "order": 10,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 8182,
+          "value": "24",
+          "valuePercentage": 0.57,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 8182,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "27",
+          "valuePercentage": 0.44,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 8182,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "6",
+          "valuePercentage": 0.75,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 8182,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "4",
+          "valuePercentage": 0.44,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 1
+        },
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 8181,
+          "isMajor": true,
+          "value": "52%",
+          "valuePercentage": 0.52,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 8181,
+          "value": "8",
+          "valuePercentage": 0.8,
+          "order": 5,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 8181,
+          "value": "3",
+          "valuePercentage": 0.6,
+          "order": 7,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 8181,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 8181,
+          "value": "63",
+          "valuePercentage": 0.51,
+          "order": 10,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 8181,
+          "value": "18",
+          "valuePercentage": 0.43,
+          "order": 15
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 8181,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "35",
+          "valuePercentage": 0.56,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 8181,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "2",
+          "valuePercentage": 0.25,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 8181,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "5",
+          "valuePercentage": 0.56,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 1
+        }
+      ]
+    },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.866Z",
+    "match": "Besa vs Kukesi",
+    "league": "Kategoria e Parë",
+    "gameId": 4815711,
+    "homeId": 5624,
+    "awayId": 12665,
+    "date": "2026-12-26",
+    "minute": 62,
+    "score": "2-1",
+    "corners": {
+      "home": 4,
+      "away": 1,
+      "total": 5
+    },
+    "projected": {
+      "home": 5,
+      "away": 2,
+      "total": 7
+    },
+    "stats": {
+      "crosses": 17,
+      "shotsInsideBox": 5,
+      "shotsOnTarget": 3,
+      "keyPasses": 0,
+      "bigChances": 0,
+      "attacks": 0,
+      "possession": {
+        "home": 49,
+        "away": 51
+      },
+      "totalShots": 9
+    },
+    "teams": {
+      "home": {
+        "corners": 4,
+        "crosses": 13,
+        "shotsInsideBox": 4,
+        "shotsOnTarget": 2,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 0,
+        "totalShots": 7
+      },
+      "away": {
+        "corners": 1,
+        "crosses": 4,
+        "shotsInsideBox": 1,
+        "shotsOnTarget": 1,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 0,
+        "totalShots": 2
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Besa vs Kukesi_62",
+    "correct": null,
+    "finalScore": null,
+    "finalCorners": null,
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.945Z",
+    "match": "Buriram United vs Bangkok United",
+    "league": "Premier",
+    "gameId": 4777431,
+    "homeId": 7747,
+    "awayId": 7753,
+    "date": "2026-12-26",
+    "minute": 90,
+    "score": "3-0",
+    "corners": {
+      "home": 6,
+      "away": 3,
+      "total": 9
+    },
+    "projected": {
+      "home": 6,
+      "away": 3,
+      "total": 9
+    },
+    "stats": {
+      "crosses": 0,
+      "shotsInsideBox": 0,
+      "attacks": 152,
+      "possession": {
+        "home": 65,
+        "away": 35
+      },
+      "totalShots": 25
+    },
+    "teams": {
+      "home": {
+        "corners": 6,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 95,
+        "totalShots": 20
+      },
+      "away": {
+        "corners": 3,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 57,
+        "totalShots": 5
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Buriram United vs Bangkok United_90",
+    "correct": true,
+    "finalScore": {
+      "home": 3,
+      "away": 0
+    },
+    "finalCorners": {
+      "home": {
+        "possession": 65,
+        "totalShots": 20,
+        "shotsOnTarget": 7,
+        "bigChances": 0,
+        "corners": 6,
+        "passesCompleted": 479,
+        "redCards": 0,
+        "attacks": 95,
+        "shotsOffTarget": 7,
+        "blockedShots": 6,
+        "freeKicks": 9,
+        "totalPasses": 530,
+        "throwIns": 15,
+        "tacklesWon": 12,
+        "clearances": 11,
+        "fouls": 12,
+        "yellowCards": 0,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "keyPasses": 0
+      },
+      "away": {
+        "possession": 35,
+        "totalShots": 5,
+        "shotsOnTarget": 1,
+        "bigChances": 0,
+        "corners": 3,
+        "passesCompleted": 225,
+        "redCards": 1,
+        "attacks": 57,
+        "shotsOffTarget": 2,
+        "blockedShots": 2,
+        "freeKicks": 11,
+        "totalPasses": 286,
+        "throwIns": 16,
+        "tacklesWon": 12,
+        "clearances": 32,
+        "fouls": 9,
+        "yellowCards": 0,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "keyPasses": 0
+      },
+      "raw": [
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 7747,
+          "isMajor": true,
+          "value": "65%",
+          "valuePercentage": 0.65,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Remates",
+          "competitorId": 7747,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "20",
+          "valuePercentage": 0.8,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Remates a Puerta",
+          "competitorId": 7747,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "7",
+          "valuePercentage": 0.88,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 24,
+          "name": "Grandes chances",
+          "competitorId": 7747,
+          "value": "0",
+          "valuePercentage": 0,
+          "order": 4,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 7747,
+          "value": "6",
+          "valuePercentage": 0.67,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 7747,
+          "value": "3",
+          "valuePercentage": 0.6,
+          "order": 7,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 19,
+          "name": "Pases completados",
+          "competitorId": 7747,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "479",
+          "valuePercentage": 0.68,
+          "categoryOrder": 2,
+          "order": 8,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 7747,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 7747,
+          "value": "95",
+          "valuePercentage": 0.62,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Remates Fuera",
+          "competitorId": 7747,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "7",
+          "valuePercentage": 0.78,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 1
+        },
+        {
+          "id": 6,
+          "name": "Remates bloqueados",
+          "competitorId": 7747,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "6",
+          "valuePercentage": 0.75,
+          "categoryOrder": 1,
+          "order": 12,
+          "markedTeam": 1
+        },
+        {
+          "id": 25,
+          "name": "Pelotas al poste",
+          "competitorId": 7747,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "1",
+          "valuePercentage": 1,
+          "categoryOrder": 1,
+          "order": 13,
+          "markedTeam": 1
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 7747,
+          "value": "9",
+          "valuePercentage": 0.45,
+          "order": 15
+        },
+        {
+          "id": 21,
+          "name": "Total de pases",
+          "competitorId": 7747,
+          "value": "530",
+          "valuePercentage": 0.65,
+          "order": 16
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 7747,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "15",
+          "valuePercentage": 0.48,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 7747,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "6",
+          "valuePercentage": 0.3,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 2
+        },
+        {
+          "id": 23,
+          "name": "Salvadas de Portero",
+          "competitorId": 7747,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "1",
+          "valuePercentage": 0.2,
+          "categoryOrder": 3,
+          "order": 52,
+          "markedTeam": 2
+        },
+        {
+          "id": 51,
+          "name": "Barridas ganadas",
+          "competitorId": 7747,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "11/12 (92%)",
+          "valuePercentage": 0.55,
+          "categoryOrder": 3,
+          "order": 53,
+          "markedTeam": 1
+        },
+        {
+          "id": 40,
+          "name": "Despejes",
+          "competitorId": 7747,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "11",
+          "valuePercentage": 0.26,
+          "categoryOrder": 3,
+          "order": 56,
+          "markedTeam": 2
+        },
+        {
+          "id": 37,
+          "name": "Faltas recibidas",
+          "competitorId": 7747,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "9",
+          "valuePercentage": 0.45,
+          "categoryOrder": 4,
+          "order": 75,
+          "markedTeam": 2
+        },
+        {
+          "id": 60,
+          "name": "Regateado",
+          "competitorId": 7747,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 4,
+          "order": 76
+        },
+        {
+          "id": 12,
+          "name": "Faltas",
+          "competitorId": 7747,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "12",
+          "valuePercentage": 0.57,
+          "categoryOrder": 5,
+          "order": 91,
+          "markedTeam": 2
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 7747,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 92
+        },
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 7753,
+          "isMajor": true,
+          "value": "35%",
+          "valuePercentage": 0.35,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Remates",
+          "competitorId": 7753,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "5",
+          "valuePercentage": 0.2,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Remates a Puerta",
+          "competitorId": 7753,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "1",
+          "valuePercentage": 0.12,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 24,
+          "name": "Grandes chances",
+          "competitorId": 7753,
+          "value": "0",
+          "valuePercentage": 0,
+          "order": 4,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 7753,
+          "value": "3",
+          "valuePercentage": 0.33,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 7753,
+          "value": "2",
+          "valuePercentage": 0.4,
+          "order": 7,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 19,
+          "name": "Pases completados",
+          "competitorId": 7753,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "225",
+          "valuePercentage": 0.32,
+          "categoryOrder": 2,
+          "order": 8,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 7753,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "1",
+          "valuePercentage": 1,
+          "categoryOrder": 5,
+          "order": 9,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 7753,
+          "value": "57",
+          "valuePercentage": 0.38,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Remates Fuera",
+          "competitorId": 7753,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "2",
+          "valuePercentage": 0.22,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 1
+        },
+        {
+          "id": 6,
+          "name": "Remates bloqueados",
+          "competitorId": 7753,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "2",
+          "valuePercentage": 0.25,
+          "categoryOrder": 1,
+          "order": 12,
+          "markedTeam": 1
+        },
+        {
+          "id": 25,
+          "name": "Pelotas al poste",
+          "competitorId": 7753,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 1,
+          "order": 13,
+          "markedTeam": 1
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 7753,
+          "value": "11",
+          "valuePercentage": 0.55,
+          "order": 15
+        },
+        {
+          "id": 21,
+          "name": "Total de pases",
+          "competitorId": 7753,
+          "value": "286",
+          "valuePercentage": 0.35,
+          "order": 16
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 7753,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "16",
+          "valuePercentage": 0.52,
+          "categoryOrder": 2,
+          "order": 38,
+          "markedTeam": 2
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 7753,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "14",
+          "valuePercentage": 0.7,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 2
+        },
+        {
+          "id": 23,
+          "name": "Salvadas de Portero",
+          "competitorId": 7753,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "4",
+          "valuePercentage": 0.8,
+          "categoryOrder": 3,
+          "order": 52,
+          "markedTeam": 2
+        },
+        {
+          "id": 51,
+          "name": "Barridas ganadas",
+          "competitorId": 7753,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "9/12 (75%)",
+          "valuePercentage": 0.45,
+          "categoryOrder": 3,
+          "order": 53,
+          "markedTeam": 1
+        },
+        {
+          "id": 40,
+          "name": "Despejes",
+          "competitorId": 7753,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "32",
+          "valuePercentage": 0.74,
+          "categoryOrder": 3,
+          "order": 56,
+          "markedTeam": 2
+        },
+        {
+          "id": 37,
+          "name": "Faltas recibidas",
+          "competitorId": 7753,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "11",
+          "valuePercentage": 0.55,
+          "categoryOrder": 4,
+          "order": 75,
+          "markedTeam": 2
+        },
+        {
+          "id": 60,
+          "name": "Regateado",
+          "competitorId": 7753,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 4,
+          "order": 76
+        },
+        {
+          "id": 12,
+          "name": "Faltas",
+          "competitorId": 7753,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "9",
+          "valuePercentage": 0.43,
+          "categoryOrder": 5,
+          "order": 91,
+          "markedTeam": 2
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 7753,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 92
+        }
+      ]
+    },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:05.947Z",
+    "match": "KS Burreli vs Iliria Fushë-Krujë",
+    "league": "Kategoria e Parë",
+    "gameId": 4815712,
+    "homeId": 16061,
+    "awayId": 20702,
+    "date": "2026-12-26",
+    "minute": 62,
+    "score": "0-1",
+    "corners": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+    },
+    "projected": {
+      "home": 0,
+      "away": 0,
+      "total": 1
+    },
+    "stats": {
+      "crosses": 30,
+      "shotsInsideBox": 1,
+      "shotsOnTarget": 0,
+      "keyPasses": 0,
+      "bigChances": 0,
+      "attacks": 117,
+      "possession": {
+        "home": 46,
+        "away": 54
+      },
+      "totalShots": 1
+    },
+    "teams": {
+      "home": {
+        "corners": 0,
+        "crosses": 15,
+        "shotsInsideBox": 1,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 59,
+        "totalShots": 1
+      },
+      "away": {
+        "corners": 0,
+        "crosses": 15,
+        "shotsInsideBox": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 58,
+        "totalShots": 0
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "KS Burreli vs Iliria Fushë-Krujë_62",
+    "correct": null,
+    "finalScore": null,
+    "finalCorners": null,
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:06.033Z",
+    "match": "Defence Force SC vs Hadiya Hossana",
+    "league": "Premier",
+    "gameId": 4908310,
+    "homeId": 91907,
+    "awayId": 57797,
+    "date": "2026-12-26",
+    "minute": 63,
+    "score": "0-1",
+    "corners": {
+      "home": 4,
+      "away": 0,
+      "total": 4
+    },
+    "projected": {
+      "home": 8,
+      "away": 0,
+      "total": 8
+    },
+    "stats": {
+      "crosses": 26,
+      "shotsInsideBox": 9,
+      "shotsOnTarget": 9,
+      "keyPasses": 0,
+      "bigChances": 0,
+      "attacks": 102,
+      "possession": {
+        "home": 66,
+        "away": 34
+      },
+      "totalShots": 15
+    },
+    "teams": {
+      "home": {
+        "corners": 4,
+        "crosses": 14,
+        "shotsInsideBox": 8,
+        "shotsOnTarget": 7,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 55,
+        "totalShots": 13
+      },
+      "away": {
+        "corners": 0,
+        "crosses": 12,
+        "shotsInsideBox": 1,
+        "shotsOnTarget": 2,
+        "keyPasses": 0,
+        "bigChances": 0,
+        "attacks": 47,
+        "totalShots": 2
+      }
+    },
+    "teamAlerts": [
+      {
+        "team": "Defence Force SC",
+        "line": 4.5,
+        "prob": 85,
+        "current": 4,
+        "projected": 8,
+        "side": "home",
+        "reasoning": "Defence Force SC 14 centros, 8 tiros área, 66% posesión | va perdiendo, necesita atacar"
+      },
+      {
+        "team": "Defence Force SC",
+        "line": 5.5,
+        "prob": 75,
+        "current": 4,
+        "projected": 8,
+        "side": "home",
+        "reasoning": "Defence Force SC 14 centros, 8 tiros área, 66% posesión | va perdiendo, necesita atacar"
+      }
+    ],
+    "totalAlerts": [],
+    "key": "Defence Force SC vs Hadiya Hossana_63",
+    "correct": null,
+    "finalScore": null,
+    "finalCorners": null,
+    "_sentAlerts": [
+      "Defence Force SC_O4.5",
+      "Defence Force SC_O5.5"
+    ],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:06.204Z",
+    "match": "Prachuap FC vs Ayutthaya FC",
+    "league": "Premier",
+    "gameId": 4777432,
+    "homeId": 12453,
+    "awayId": 12092,
+    "date": "2026-12-26",
+    "minute": 90,
+    "score": "3-1",
+    "corners": {
+      "home": 2,
+      "away": 6,
+      "total": 8
+    },
+    "projected": {
+      "home": 2,
+      "away": 6,
+      "total": 8
+    },
+    "stats": {
+      "crosses": 0,
+      "shotsInsideBox": 0,
+      "attacks": 131,
+      "possession": {
+        "home": 41,
+        "away": 59
+      },
+      "totalShots": 25
+    },
+    "teams": {
+      "home": {
+        "corners": 2,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 56,
+        "totalShots": 10
+      },
+      "away": {
+        "corners": 6,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 75,
+        "totalShots": 15
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "Prachuap FC vs Ayutthaya FC_90",
+    "correct": true,
+    "finalScore": {
+      "home": 3,
+      "away": 1
+    },
+    "finalCorners": {
+      "home": {
+        "possession": 41,
+        "totalShots": 10,
+        "shotsOnTarget": 5,
+        "bigChances": 0,
+        "corners": 2,
+        "passesCompleted": 192,
+        "redCards": 0,
+        "attacks": 56,
+        "shotsOffTarget": 4,
+        "blockedShots": 1,
+        "freeKicks": 15,
+        "totalPasses": 252,
+        "throwIns": 19,
+        "tacklesWon": 17,
+        "clearances": 28,
+        "fouls": 10,
+        "yellowCards": 3,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "keyPasses": 0
+      },
+      "away": {
+        "possession": 59,
+        "totalShots": 15,
+        "shotsOnTarget": 6,
+        "bigChances": 0,
+        "corners": 6,
+        "passesCompleted": 299,
+        "redCards": 0,
+        "attacks": 75,
+        "shotsOffTarget": 5,
+        "blockedShots": 4,
+        "freeKicks": 10,
+        "totalPasses": 362,
+        "throwIns": 19,
+        "tacklesWon": 12,
+        "clearances": 12,
+        "fouls": 15,
+        "yellowCards": 3,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "keyPasses": 0
+      },
+      "raw": [
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 12453,
+          "isMajor": true,
+          "value": "41%",
+          "valuePercentage": 0.41,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Remates",
+          "competitorId": 12453,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "10",
+          "valuePercentage": 0.4,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Remates a Puerta",
+          "competitorId": 12453,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "5",
+          "valuePercentage": 0.45,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 24,
+          "name": "Grandes chances",
+          "competitorId": 12453,
+          "value": "0",
+          "valuePercentage": 0,
+          "order": 4,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 12453,
+          "value": "2",
+          "valuePercentage": 0.25,
+          "order": 5,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 12453,
+          "value": "3",
+          "valuePercentage": 0.5,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 19,
+          "name": "Pases completados",
+          "competitorId": 12453,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "192",
+          "valuePercentage": 0.39,
+          "categoryOrder": 2,
+          "order": 8,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 12453,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 12453,
+          "value": "56",
+          "valuePercentage": 0.43,
+          "order": 10,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Remates Fuera",
+          "competitorId": 12453,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "4",
+          "valuePercentage": 0.44,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 2
+        },
+        {
+          "id": 6,
+          "name": "Remates bloqueados",
+          "competitorId": 12453,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "1",
+          "valuePercentage": 0.2,
+          "categoryOrder": 1,
+          "order": 12,
+          "markedTeam": 2
+        },
+        {
+          "id": 25,
+          "name": "Pelotas al poste",
+          "competitorId": 12453,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 1,
+          "order": 13,
+          "markedTeam": 2
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 12453,
+          "value": "15",
+          "valuePercentage": 0.6,
+          "order": 15
+        },
+        {
+          "id": 21,
+          "name": "Total de pases",
+          "competitorId": 12453,
+          "value": "252",
+          "valuePercentage": 0.41,
+          "order": 16
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 12453,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "19",
+          "valuePercentage": 0.5,
+          "categoryOrder": 2,
+          "order": 38
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 12453,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "9",
+          "valuePercentage": 0.56,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 23,
+          "name": "Salvadas de Portero",
+          "competitorId": 12453,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "5",
+          "valuePercentage": 0.71,
+          "categoryOrder": 3,
+          "order": 52,
+          "markedTeam": 1
+        },
+        {
+          "id": 51,
+          "name": "Barridas ganadas",
+          "competitorId": 12453,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "12/17 (71%)",
+          "valuePercentage": 0.49,
+          "categoryOrder": 3,
+          "order": 53,
+          "markedTeam": 2
+        },
+        {
+          "id": 40,
+          "name": "Despejes",
+          "competitorId": 12453,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "28",
+          "valuePercentage": 0.7,
+          "categoryOrder": 3,
+          "order": 56,
+          "markedTeam": 1
+        },
+        {
+          "id": 37,
+          "name": "Faltas recibidas",
+          "competitorId": 12453,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "15",
+          "valuePercentage": 0.6,
+          "categoryOrder": 4,
+          "order": 75,
+          "markedTeam": 1
+        },
+        {
+          "id": 60,
+          "name": "Regateado",
+          "competitorId": 12453,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 4,
+          "order": 76
+        },
+        {
+          "id": 12,
+          "name": "Faltas",
+          "competitorId": 12453,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "10",
+          "valuePercentage": 0.4,
+          "categoryOrder": 5,
+          "order": 91,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 12453,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "3",
+          "valuePercentage": 0.5,
+          "categoryOrder": 5,
+          "order": 92
+        },
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 12092,
+          "isMajor": true,
+          "value": "59%",
+          "valuePercentage": 0.59,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 3,
+          "name": "Total Remates",
+          "competitorId": 12092,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "15",
+          "valuePercentage": 0.6,
+          "categoryOrder": 1,
+          "order": 2,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 4,
+          "name": "Remates a Puerta",
+          "competitorId": 12092,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "isMajor": true,
+          "value": "6",
+          "valuePercentage": 0.55,
+          "categoryOrder": 1,
+          "order": 3,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 24,
+          "name": "Grandes chances",
+          "competitorId": 12092,
+          "value": "0",
+          "valuePercentage": 0,
+          "order": 4,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 12092,
+          "value": "6",
+          "valuePercentage": 0.75,
+          "order": 5,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 9,
+          "name": "Fueras de Juego",
+          "competitorId": 12092,
+          "value": "3",
+          "valuePercentage": 0.5,
+          "order": 7,
+          "isTop": true
+        },
+        {
+          "id": 19,
+          "name": "Pases completados",
+          "competitorId": 12092,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "299",
+          "valuePercentage": 0.61,
+          "categoryOrder": 2,
+          "order": 8,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 2,
+          "name": "Tarjetas Rojas",
+          "competitorId": 12092,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 9,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 12092,
+          "value": "75",
+          "valuePercentage": 0.57,
+          "order": 10,
+          "markedTeam": 2,
+          "isTop": true
+        },
+        {
+          "id": 5,
+          "name": "Remates Fuera",
+          "competitorId": 12092,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "5",
+          "valuePercentage": 0.56,
+          "categoryOrder": 1,
+          "order": 11,
+          "markedTeam": 2
+        },
+        {
+          "id": 6,
+          "name": "Remates bloqueados",
+          "competitorId": 12092,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "4",
+          "valuePercentage": 0.8,
+          "categoryOrder": 1,
+          "order": 12,
+          "markedTeam": 2
+        },
+        {
+          "id": 25,
+          "name": "Pelotas al poste",
+          "competitorId": 12092,
+          "categoryId": 46,
+          "categoryName": "Remates",
+          "value": "1",
+          "valuePercentage": 1,
+          "categoryOrder": 1,
+          "order": 13,
+          "markedTeam": 2
+        },
+        {
+          "id": 13,
+          "name": "Saques de falta",
+          "competitorId": 12092,
+          "value": "10",
+          "valuePercentage": 0.4,
+          "order": 15
+        },
+        {
+          "id": 21,
+          "name": "Total de pases",
+          "competitorId": 12092,
+          "value": "362",
+          "valuePercentage": 0.59,
+          "order": 16
+        },
+        {
+          "id": 15,
+          "name": "Saques de banda",
+          "competitorId": 12092,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "19",
+          "valuePercentage": 0.5,
+          "categoryOrder": 2,
+          "order": 38
+        },
+        {
+          "id": 14,
+          "name": "Saques de puerta",
+          "competitorId": 12092,
+          "categoryId": 47,
+          "categoryName": "Pases",
+          "value": "7",
+          "valuePercentage": 0.44,
+          "categoryOrder": 2,
+          "order": 42,
+          "markedTeam": 1
+        },
+        {
+          "id": 23,
+          "name": "Salvadas de Portero",
+          "competitorId": 12092,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "2",
+          "valuePercentage": 0.29,
+          "categoryOrder": 3,
+          "order": 52,
+          "markedTeam": 1
+        },
+        {
+          "id": 51,
+          "name": "Barridas ganadas",
+          "competitorId": 12092,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "9/12 (75%)",
+          "valuePercentage": 0.51,
+          "categoryOrder": 3,
+          "order": 53,
+          "markedTeam": 2
+        },
+        {
+          "id": 40,
+          "name": "Despejes",
+          "competitorId": 12092,
+          "categoryId": 48,
+          "categoryName": "Defensivas",
+          "value": "12",
+          "valuePercentage": 0.3,
+          "categoryOrder": 3,
+          "order": 56,
+          "markedTeam": 1
+        },
+        {
+          "id": 37,
+          "name": "Faltas recibidas",
+          "competitorId": 12092,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "10",
+          "valuePercentage": 0.4,
+          "categoryOrder": 4,
+          "order": 75,
+          "markedTeam": 1
+        },
+        {
+          "id": 60,
+          "name": "Regateado",
+          "competitorId": 12092,
+          "categoryId": 49,
+          "categoryName": "Duelos",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 4,
+          "order": 76
+        },
+        {
+          "id": 12,
+          "name": "Faltas",
+          "competitorId": 12092,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "15",
+          "valuePercentage": 0.6,
+          "categoryOrder": 5,
+          "order": 91,
+          "markedTeam": 1
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 12092,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "3",
+          "valuePercentage": 0.5,
+          "categoryOrder": 5,
+          "order": 92
+        }
+      ]
+    },
+    "_sentAlerts": [],
+    "modelVersion": 5
+  },
+  {
+    "timestamp": "2026-12-26T13:51:06.288Z",
+    "match": "FC Shfaram vs Akhva Sha'ab",
+    "league": "Division 4 - Regular",
+    "gameId": 4932144,
+    "homeId": 71361,
+    "awayId": 45619,
+    "date": "2026-12-26",
+    "minute": 90,
+    "score": "4-0",
+    "corners": {
+      "home": 11,
+      "away": 1,
+      "total": 12
+    },
+    "projected": {
+      "home": 11,
+      "away": 1,
+      "total": 12
+    },
+    "stats": {
+      "crosses": 0,
+      "shotsInsideBox": 0,
+      "attacks": 201,
+      "possession": {
+        "home": 64,
+        "away": 36
+      },
+      "totalShots": 0
+    },
+    "teams": {
+      "home": {
+        "corners": 11,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 123,
+        "totalShots": 0
+      },
+      "away": {
+        "corners": 1,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "attacks": 78,
+        "totalShots": 0
+      }
+    },
+    "teamAlerts": [],
+    "totalAlerts": [],
+    "key": "FC Shfaram vs Akhva Sha'ab_90",
+    "correct": true,
+    "finalScore": {
+      "home": 4,
+      "away": 0
+    },
+    "finalCorners": {
+      "home": {
+        "possession": 64,
+        "corners": 11,
+        "attacks": 123,
+        "yellowCards": 0,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "away": {
+        "possession": 36,
+        "corners": 1,
+        "attacks": 78,
+        "yellowCards": 3,
+        "crosses": 0,
+        "shotsInsideBox": 0,
+        "totalShots": 0,
+        "shotsOnTarget": 0,
+        "keyPasses": 0,
+        "bigChances": 0
+      },
+      "raw": [
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 71361,
+          "isMajor": true,
+          "value": "64%",
+          "valuePercentage": 0.64,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 71361,
+          "value": "11",
+          "valuePercentage": 0.92,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 71361,
+          "value": "123",
+          "valuePercentage": 0.61,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 71361,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "0",
+          "valuePercentage": 0,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 1
+        },
+        {
+          "id": 10,
+          "name": "Posesión",
+          "competitorId": 45619,
+          "isMajor": true,
+          "value": "36%",
+          "valuePercentage": 0.36,
+          "isPrimary": true,
+          "order": 0,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 8,
+          "name": "Saques de Esquina",
+          "competitorId": 45619,
+          "value": "1",
+          "valuePercentage": 0.08,
+          "order": 5,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 11,
+          "name": "Ataques",
+          "competitorId": 45619,
+          "value": "78",
+          "valuePercentage": 0.39,
+          "order": 10,
+          "markedTeam": 1,
+          "isTop": true
+        },
+        {
+          "id": 1,
+          "name": "Tarjetas Amarillas",
+          "competitorId": 45619,
+          "categoryId": 50,
+          "categoryName": "Disciplinarias",
+          "value": "3",
+          "valuePercentage": 1,
+          "categoryOrder": 5,
+          "order": 92,
+          "markedTeam": 1
         }
       ]
     },
