@@ -189,9 +189,9 @@
     "totalShotsBox": 0
   },
   "Premier": {
-    "matches": 2886,
-    "totalCorners": 26289,
-    "totalProjected": 26406,
+    "matches": 2892,
+    "totalCorners": 26338,
+    "totalProjected": 26455,
     "totalCrosses": 23695,
     "totalShotsBox": 10271
   },
@@ -259,9 +259,9 @@
     "totalShotsBox": 203
   },
   "Division 1": {
-    "matches": 439,
-    "totalCorners": 3916,
-    "totalProjected": 3905,
+    "matches": 442,
+    "totalCorners": 3942,
+    "totalProjected": 3931,
     "totalCrosses": 1069,
     "totalShotsBox": 232
   },
@@ -406,11 +406,11 @@
     "totalShotsBox": 8
   },
   "Serie B": {
-    "matches": 285,
-    "totalCorners": 2716,
-    "totalProjected": 2760,
-    "totalCrosses": 9877,
-    "totalShotsBox": 4513
+    "matches": 286,
+    "totalCorners": 2720,
+    "totalProjected": 2764,
+    "totalCrosses": 9908,
+    "totalShotsBox": 4526
   },
   "Primera C Metropolitana - Zona A": {
     "matches": 161,
@@ -1162,11 +1162,11 @@
     "totalShotsBox": 16
   },
   "Liga": {
-    "matches": 401,
-    "totalCorners": 4042,
-    "totalProjected": 4041,
-    "totalCrosses": 7499,
-    "totalShotsBox": 3907
+    "matches": 404,
+    "totalCorners": 4073,
+    "totalProjected": 4072,
+    "totalCrosses": 7539,
+    "totalShotsBox": 3922
   },
   "Copa Africana de Naciones (F)": {
     "matches": 13,
@@ -1470,11 +1470,11 @@
     "totalShotsBox": 335
   },
   "Jupiler Pro": {
-    "matches": 297,
-    "totalCorners": 3057,
-    "totalProjected": 3070,
-    "totalCrosses": 11039,
-    "totalShotsBox": 5558
+    "matches": 298,
+    "totalCorners": 3066,
+    "totalProjected": 3079,
+    "totalCrosses": 11072,
+    "totalShotsBox": 5581
   },
   "Premiership": {
     "matches": 261,
@@ -1512,9 +1512,9 @@
     "totalShotsBox": 410
   },
   "Segunda división de": {
-    "matches": 326,
-    "totalCorners": 2981,
-    "totalProjected": 2953,
+    "matches": 327,
+    "totalCorners": 2990,
+    "totalProjected": 2962,
     "totalCrosses": 1208,
     "totalShotsBox": 460
   },
@@ -2177,9 +2177,9 @@
     "totalShotsBox": 901
   },
   "Liga Super - Regular": {
-    "matches": 93,
-    "totalCorners": 844,
-    "totalProjected": 849,
+    "matches": 94,
+    "totalCorners": 854,
+    "totalProjected": 859,
     "totalCrosses": 125,
     "totalShotsBox": 34
   },
@@ -3199,9 +3199,9 @@
     "totalShotsBox": 500
   },
   "QSL Cup": {
-    "matches": 47,
-    "totalCorners": 429,
-    "totalProjected": 431,
+    "matches": 48,
+    "totalCorners": 434,
+    "totalProjected": 436,
     "totalCrosses": 60,
     "totalShotsBox": 22
   },
@@ -3927,11 +3927,11 @@
     "totalShotsBox": 24
   },
   "A-League": {
-    "matches": 50,
-    "totalCorners": 508,
-    "totalProjected": 511,
-    "totalCrosses": 1646,
-    "totalShotsBox": 845
+    "matches": 52,
+    "totalCorners": 531,
+    "totalProjected": 534,
+    "totalCrosses": 1693,
+    "totalShotsBox": 879
   },
   "Cup - Tercera Ronda": {
     "matches": 34,
@@ -5568,6 +5568,13 @@
     "matches": 1,
     "totalCorners": 5,
     "totalProjected": 5,
+    "totalCrosses": 0,
+    "totalShotsBox": 0
+  },
+  "Emperors Cup -": {
+    "matches": 1,
+    "totalCorners": 12,
+    "totalProjected": 12,
     "totalCrosses": 0,
     "totalShotsBox": 0
   }
